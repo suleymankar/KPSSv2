@@ -1,0 +1,864 @@
+{
+  "meta": {
+    "baslik": "2709 Sayılı Türkiye Cumhuriyeti Anayasası — KPSS Soru Bankası",
+    "kaynak": "mevzuat.gov.tr — 2709 Sayılı T.C. Anayasası (6771 sayılı Kanun dâhil güncel metin)",
+    "surum": "2.0.0",
+    "sonGuncelleme": "2026-12-01",
+    "bolumler": [
+      {
+        "id": "genel-esaslar",
+        "ad": "Genel Esaslar",
+        "aralik": "Madde 1–11",
+        "aciklama": "Devletin şekli, Cumhuriyetin nitelikleri, değiştirilemez hükümler, egemenlik, erkler ve eşitlik."
+      },
+      {
+        "id": "temel-haklar",
+        "ad": "Temel Haklar ve Ödevler",
+        "aralik": "Madde 12–74",
+        "aciklama": "Sınırlama ilkeleri, çekirdek haklar, kişi, sosyal-ekonomik ve siyasi haklar."
+      },
+      {
+        "id": "yasama",
+        "ad": "Yasama (TBMM)",
+        "aralik": "Madde 75–100",
+        "aciklama": "TBMM'nin kuruluşu, seçimler, dokunulmazlık, kanun yapım süreci, çoğunluklar ve denetim yolları."
+      },
+      {
+        "id": "yurutme",
+        "ad": "Yürütme ve İdare",
+        "aralik": "Madde 101–137",
+        "aciklama": "Cumhurbaşkanı, CB kararnameleri, cezai sorumluluk, seçimlerin yenilenmesi, MGK, OHAL ve idare."
+      },
+      {
+        "id": "yargi",
+        "ad": "Yargı",
+        "aralik": "Madde 138–160",
+        "aciklama": "Mahkemelerin bağımsızlığı, AYM, iptal/itiraz yolları, Yargıtay, Danıştay, HSK ve Sayıştay."
+      },
+      {
+        "id": "mali-son",
+        "ad": "Mali, Ekonomik ve Son Hükümler",
+        "aralik": "Madde 161–177",
+        "aciklama": "Bütçe ve kesinhesap, ormanlar, inkılap kanunları, Anayasanın değiştirilmesi ve metin bütünlüğü."
+      }
+    ]
+  },
+  "sorular": [
+    {
+      "id": "anayasa-001",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 2",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 2. maddesinde sayılan Cumhuriyetin nitelikleri arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": {
+        "A": "İnsan haklarına saygılı devlet",
+        "B": "Atatürk milliyetçiliğine bağlı devlet",
+        "C": "Demokratik, lâik ve sosyal bir hukuk devleti",
+        "D": "İnsan haklarına dayalı devlet",
+        "E": "Başlangıçta belirtilen temel ilkelere dayanan devlet"
+      },
+      "dogru": "D",
+      "dayanak": "Madde 2: Türkiye Cumhuriyeti, toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, lâik ve sosyal bir hukuk Devletidir.",
+      "aciklama": "1961 Anayasası 'insan haklarına dayalı' ifadesini kullanırken, 1982 (2709 sayılı) Anayasası 2. maddesinde 'insan haklarına saygılı' ifadesine yer vermiştir. KPSS'de en sık sorulan anayasal ifade farklarından biridir."
+    },
+    {
+      "id": "anayasa-002",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 4",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 4. maddesine göre aşağıdakilerden hangisi 'değiştirilemez ve değiştirilmesi teklif edilemez' hükümler kapsamında değildir?",
+      "secenekler": {
+        "A": "Türkiye Devletinin şeklinin Cumhuriyet olması",
+        "B": "Devletin dilinin Türkçe ve başkentinin Ankara olması",
+        "C": "Egemenliğin kayıtsız şartsız Millete ait olması",
+        "D": "Bayrağın, şekli kanununda belirtilen beyaz ay yıldızlı al bayrak olması",
+        "E": "Cumhuriyetin demokratik, lâik ve sosyal bir hukuk Devleti olması"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 4: Anayasanın 1 inci maddesindeki Devletin şeklinin Cumhuriyet olduğu hakkındaki hüküm ile, 2 nci maddesindeki Cumhuriyetin nitelikleri ve 3 üncü maddesi hükümleri değiştirilemez ve değiştirilmesi teklif edilemez.",
+      "aciklama": "Değiştirilemez hükümler yalnızca ilk 3 maddedir (m.1 Devletin şekli, m.2 Cumhuriyetin nitelikleri, m.3 Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti). Egemenlik 6. maddede düzenlendiği için 4. maddenin koruma listesinde yer almaz."
+    },
+    {
+      "id": "anayasa-003",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 3",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 3. maddesinde aşağıdakilerden hangisi açıkça düzenlenmemiştir?",
+      "secenekler": {
+        "A": "Türkiye Devletinin ülkesi ve milletiyle bölünmez bir bütün olduğu",
+        "B": "Resmî dilin Türkçe olduğu",
+        "C": "Millî marşın İstiklâl Marşı olduğu",
+        "D": "Başkentin Ankara olduğu",
+        "E": "Devletin para biriminin Türk Lirası olduğu"
+      },
+      "dogru": "E",
+      "dayanak": "Madde 3: Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türkçedir. Bayrağı, şekli kanununda belirtilen, beyaz ay yıldızlı al bayraktır. Millî marşı 'İstiklâl Marşı'dır. Başkenti Ankara'dır.",
+      "aciklama": "Anayasa'nın 3. maddesi bölünmez bütünlük, dil, bayrak, millî marş ve başkenti düzenler. Para birimi Anayasa'nın 3. maddesinde yer almaz; para basılmasına karar verme yetkisi TBMM'ye aittir (m.87)."
+    },
+    {
+      "id": "anayasa-004",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 8",
+      "zorluk": "orta",
+      "soru": "6771 sayılı Kanun ile yapılan değişiklik sonrasında 2709 sayılı Anayasa'nın 8. maddesine göre yürütme yetkisi ve görevi kim tarafından kullanılır ve yerine getirilir?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı ve Bakanlar Kurulu tarafından",
+        "B": "Yalnızca Cumhurbaşkanı tarafından",
+        "C": "Cumhurbaşkanı ve Türkiye Büyük Millet Meclisi tarafından",
+        "D": "Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanlar kurulu tarafından",
+        "E": "Cumhurbaşkanı ve Başbakan tarafından"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 8 (6771 s.K. ile değişik): Yürütme yetkisi ve görevi, Cumhurbaşkanı tarafından, Anayasaya ve kanunlara uygun olarak kullanılır ve yerine getirilir.",
+      "aciklama": "6771 sayılı Kanun (2017) ile Bakanlar Kurulu ve Başbakanlık kaldırılmış, yürütme yetki ve görevi tek başına Cumhurbaşkanına verilmiştir."
+    },
+    {
+      "id": "anayasa-005",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 9",
+      "zorluk": "kolay",
+      "soru": "6771 sayılı Kanun ile 2709 sayılı Anayasa'nın 9. maddesinde yapılan değişiklikle yargı yetkisini kullanan mahkemelerin niteliğine hangi ibare eklenmiştir?",
+      "secenekler": {
+        "A": "Özerk",
+        "B": "Tarafsız",
+        "C": "Aleni",
+        "D": "Üstün",
+        "E": "Sürekli"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 9 (6771 s.K. ile değişik): Yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır.",
+      "aciklama": "Madde 9'da daha önce yalnızca 'bağımsız mahkemelerce' ibaresi yer alıyordu. 2017 tarihli 6771 sayılı Kanun ile 've tarafsız' ibaresi eklenerek 'bağımsız ve tarafsız mahkemelerce' hâline getirilmiştir."
+    },
+    {
+      "id": "anayasa-006",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 10",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 10. maddesine göre aşağıdakilerden hangisi için alınacak tedbirlerin eşitlik ilkesine aykırı sayılmayacağı (pozitif ayrımcılık) madde metninde açıkça sayılmamıştır?",
+      "secenekler": {
+        "A": "Çocuklar ve yaşlılar",
+        "B": "Özürlüler (engelliler)",
+        "C": "Harp ve vazife şehitlerinin dul ve yetimleri",
+        "D": "Malûl ve gaziler",
+        "E": "İşsizler ve dar gelirliler"
+      },
+      "dogru": "E",
+      "dayanak": "Madde 10 (5982 s.K. ek fıkra): Çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri ile malul ve gaziler için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz.",
+      "aciklama": "2010 yılındaki 5982 sayılı Kanun değişikliğiyle m.10'da kadın-erkek eşitliği için alınan tedbirlerin yanında çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri ile malûl ve gaziler açıkça sayılmıştır. İşsizler ve dar gelirliler bu fıkrada yer almaz."
+    },
+    {
+      "id": "anayasa-007",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 6 ve 7",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 6. ve 7. maddelerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Egemenlik, kayıtsız şartsız Milletindir.",
+        "B": "Egemenliğin kullanılması hiçbir surette hiçbir kişiye, zümreye veya sınıfa bırakılamaz.",
+        "C": "Hiçbir kimse veya organ kaynağını Anayasadan almayan bir Devlet yetkisi kullanamaz.",
+        "D": "Yasama yetkisi Türk Milleti adına TBMM'nindir ve zorunlu hallerde Cumhurbaşkanına devredilebilir.",
+        "E": "Türk Milleti egemenliğini Anayasanın koyduğu esaslara göre yetkili organları eliyle kullanır."
+      },
+      "dogru": "D",
+      "dayanak": "Madde 7: Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisinindir. Bu yetki devredilemez.",
+      "aciklama": "Anayasa'nın 7. maddesi son derece açıktır: Yasama yetkisi TBMM'nindir ve bu yetki hiçbir şart altında devredilemez."
+    },
+    {
+      "id": "anayasa-008",
+      "bolumId": "genel-esaslar",
+      "madde": "Madde 11",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 11. maddesinde düzenlenen 'Anayasanın bağlayıcılığı ve üstünlüğü' ilkesine göre Anayasa hükümleri aşağıdakilerden hangilerini bağlar?",
+      "secenekler": {
+        "A": "Yalnızca yasama ve yürütme organlarını",
+        "B": "Yalnızca devlet organları ve kamu tüzelkişilerini",
+        "C": "Yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri",
+        "D": "Yalnızca mahkemeleri ve idari makamları",
+        "E": "Yalnızca TBMM, Cumhurbaşkanı ve Anayasa Mahkemesini"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 11: Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır. Kanunlar Anayasaya aykırı olamaz.",
+      "aciklama": "Anayasa'nın bağlayıcılığı yalnızca devlet organlarını değil, idare makamlarını ve diğer tüm kuruluş ve gerçek/tüzel kişileri de kapsar."
+    },
+    {
+      "id": "anayasa-009",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 13",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 13. maddesine göre temel hak ve hürriyetlerin olağan dönemlerde sınırlanmasıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Temel hak ve hürriyetlerin özlerine dokunulamaz.",
+        "B": "Yalnızca Anayasanın ilgili maddelerinde belirtilen özel sebeplere bağlı olarak sınırlanabilir.",
+        "C": "Ancak kanunla sınırlanabilir; Cumhurbaşkanlığı kararnamesi ile temel haklar sınırlanamaz.",
+        "D": "Sınırlamalar demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.",
+        "E": "Genel sınırlama sebeplerine dayanılarak her temel hak idari düzenleyici işlemlerle sınırlanabilir."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 13 (4709 s.K. ile değişik): Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Bu sınırlamalar, Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.",
+      "aciklama": "2001 tarihli 4709 sayılı Kanun değişikliğiyle genel sınırlama sebepleri kaldırılmış, yalnızca ilgili maddede yazılı özel sınırlama sebepleri ve kanunla sınırlama şartı benimsenmiştir."
+    },
+    {
+      "id": "anayasa-010",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 15",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 15. maddesine göre savaş, seferberlik veya olağanüstü hâllerde dahi dokunulamayacak 'çekirdek haklar' arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": {
+        "A": "Yaşama hakkı ile maddi ve manevi varlığın bütünlüğü (savaş hukukuna uygun fiiller hariç)",
+        "B": "Kimsenin din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaması",
+        "C": "Suç ve cezaların geçmişe yürütülememesi",
+        "D": "Suçluluğu mahkeme kararı ile saptanıncaya kadar kimsenin suçlu sayılamaması",
+        "E": "Yerleşme ve seyahat hürriyeti"
+      },
+      "dogru": "E",
+      "dayanak": "Madde 15/2: Savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında, kişinin yaşama hakkına, maddî ve manevî varlığının bütünlüğüne dokunulamaz; kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz ve bunlardan dolayı suçlanamaz; suç ve cezalar geçmişe yürütülemez; suçluluğu mahkeme kararı ile saptanıncaya kadar kimse suçlu sayılamaz.",
+      "aciklama": "Yerleşme ve seyahat hürriyeti m.15/2'de sayılan dokunulmaz çekirdek haklardan değildir; olağanüstü hâllerde durumun gerektirdiği ölçüde durdurulabilir. Ayrıca 6771 sayılı Kanun ile m.15'teki 'sıkıyönetim' ibaresi de kaldırılmıştır."
+    },
+    {
+      "id": "anayasa-011",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 19",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 19. maddesine göre yakalanan veya tutuklanan kişinin hâkim önüne çıkarılma süresi (tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç) bireysel suçlarda ve toplu olarak işlenen suçlarda en geç ne kadardır?",
+      "secenekler": {
+        "A": "Bireysel suçlarda 24 saat, toplu suçlarda 48 saat",
+        "B": "Bireysel suçlarda 48 saat, toplu suçlarda 4 gün",
+        "C": "Bireysel suçlarda 48 saat, toplu suçlarda 7 gün",
+        "D": "Bireysel suçlarda 72 saat, toplu suçlarda 5 gün",
+        "E": "Bireysel suçlarda 24 saat, toplu suçlarda 4 gün"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 19/5 (4709 s.K. ile değişik): Yakalanan veya tutuklanan kişi, tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç en geç kırksekiz saat ve toplu olarak işlenen suçlarda en çok dört gün içinde hâkim önüne çıkarılır.",
+      "aciklama": "Bireysel suçlarda en geç 48 saat, toplu suçlarda en çok 4 gündür. Bu süreler olağanüstü hâl ve savaş hâllerinde uzatılabilir."
+    },
+    {
+      "id": "anayasa-012",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 20 ve 21",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 20 ve 21. maddelerine göre, gecikmesinde sakınca bulunan hâllerde kanunla yetkili kılınmış merciin yazılı emriyle yapılan arama veya el koyma kararının hâkim onayına sunulma ve hâkimin kararını açıklama süreleri sırasıyla ne kadardır?",
+      "secenekler": {
+        "A": "12 saat içinde onayına sunulur; hâkim 24 saat içinde kararını açıklar",
+        "B": "24 saat içinde onayına sunulur; hâkim 24 saat içinde kararını açıklar",
+        "C": "24 saat içinde onayına sunulur; hâkim 48 saat içinde kararını açıklar",
+        "D": "48 saat içinde onayına sunulur; hâkim 48 saat içinde kararını açıklar",
+        "E": "48 saat içinde onayına sunulur; hâkim 72 saat içinde kararını açıklar"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 20 ve 21: Yetkili merciin kararı yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını el koymadan itibaren kırksekiz saat içinde açıklar; aksi halde, el koyma kendiliğinden kalkar.",
+      "aciklama": "Özel hayatın gizliliği (m.20), konut dokunulmazlığı (m.21) ve haberleşme hürriyeti (m.22) bakımından yetkili merciin yazılı emri 24 saat içinde hâkim onayına sunulur; hâkim kararını 48 saat içinde açıklar, aksi hâlde karar kendiliğinden kalkar."
+    },
+    {
+      "id": "anayasa-013",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 38",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 38. maddesinde düzenlenen 'Suç ve cezalara ilişkin esaslar' hakkında aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Ceza sorumluluğu şahsidir.",
+        "B": "Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez.",
+        "C": "Hiç kimse yalnızca sözleşmeden doğan bir yükümlülüğü yerine getirememesinden dolayı özgürlüğünden alıkonulamaz.",
+        "D": "Ölüm cezası ve genel müsadere cezası verilemez.",
+        "E": "İdare, ağır disiplin suçlarında kişi hürriyetinin kısıtlanması sonucunu doğuran müeyyide uygulayabilir."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 38/11: İdare, kişi hürriyetinin kısıtlanması sonucunu doğuran bir müeyyide uygulayamaz. Silahlı Kuvvetlerin iç düzeni bakımından bu hükme kanunla istisnalar getirilebilir.",
+      "aciklama": "İdare, kural olarak kişi hürriyetini kısıtlayan yaptırım (hapis vb.) uygulayamaz; bu kuralın tek istisnası Silahlı Kuvvetlerin iç düzeni bakımından kanunla getirilebilecek düzenlemelerdir."
+    },
+    {
+      "id": "anayasa-014",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 53 ve 54",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 53. maddesine göre memurlar ve diğer kamu görevlilerinin toplu sözleşme yapması sırasında uyuşmazlık çıkması hâlinde başvurulan ve kararları kesin olup toplu sözleşme hükmünde sayılan kurul aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Yüksek Hakem Kurulu",
+        "B": "Kamu Görevlileri Hakem Kurulu",
+        "C": "Ekonomik ve Sosyal Konsey",
+        "D": "Kamu Denetçiliği Kurumu",
+        "E": "Devlet Denetleme Kurulu"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 53 (5982 s.K. ek fıkra): Memurlar ve diğer kamu görevlileri, toplu sözleşme yapma hakkına sahiptirler. Toplu sözleşme yapılması sırasında uyuşmazlık çıkması halinde taraflar Kamu Görevlileri Hakem Kuruluna başvurabilir. Kamu Görevlileri Hakem Kurulu kararları kesindir ve toplu sözleşme hükmündedir.",
+      "aciklama": "İşçilerin grev ve lokavt uyuşmazlıklarında 'Yüksek Hakem Kurulu' (m.54), memurlar ve diğer kamu görevlilerinin toplu sözleşme uyuşmazlıklarında ise 'Kamu Görevlileri Hakem Kurulu' (m.53) görevlidir. KPSS bu ikisini sıkça karıştırmaya çalışır."
+    },
+    {
+      "id": "anayasa-015",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 67",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 67. maddesine göre aşağıdakilerden hangisi seçimlerde oy kullanabilir?",
+      "secenekler": {
+        "A": "Silah altında bulunan erler",
+        "B": "Silah altında bulunan erbaşlar",
+        "C": "Askerî öğrenciler",
+        "D": "Taksirli suçlardan hüküm giyip ceza infaz kurumunda bulunan hükümlüler",
+        "E": "Kasten işlenen suçtan dolayı ceza infaz kurumunda bulunan hükümlüler"
+      },
+      "dogru": "D",
+      "dayanak": "Madde 67/5: Silah altında bulunan er ve erbaşlar ile askerî öğrenciler, taksirli suçlardan hüküm giyenler hariç ceza infaz kurumlarında bulunan hükümlüler oy kullanamazlar.",
+      "aciklama": "Taksirli suçlardan hüküm giyenler ile tutuklular oy kullanabilir. Silah altındaki er ve erbaşlar, askerî öğrenciler ve kasten işlenen suçlardan cezaevinde bulunan hükümlüler oy kullanamaz. Ayrıca m.67/son uyarınca seçim kanunlarında yapılan değişiklikler yürürlüğe girdiği tarihten itibaren 1 yıl içinde yapılacak seçimlerde uygulanmaz."
+    },
+    {
+      "id": "anayasa-016",
+      "bolumId": "temel-haklar",
+      "madde": "Madde 68, 69 ve 74",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 74. maddesi uyarınca TBMM Başkanlığına bağlı olarak kurulan ve idarenin işleyişiyle ilgili şikâyetleri inceleyen Kamu Denetçiliği Kurumunun başındaki Kamu Başdenetçisi kim tarafından ve kaç yıl için seçilir?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı tarafından 4 yıl için",
+        "B": "TBMM tarafından gizli oyla 4 yıl için",
+        "C": "TBMM tarafından açık oyla 5 yıl için",
+        "D": "Anayasa Mahkemesi tarafından 4 yıl için",
+        "E": "Danıştay Genel Kurulu tarafından 5 yıl için"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 74 (5982 s.K. ek fıkralar): Kamu Başdenetçisi Türkiye Büyük Millet Meclisi tarafından gizli oyla dört yıl için seçilir. İlk iki oylamada üye tamsayısının 2/3, üçüncü oylamada üye tamsayısının salt çoğunluğu aranır.",
+      "aciklama": "Kamu Başdenetçisi TBMM tarafından gizli oyla 4 yıl için seçilir (TBMM Başkanı seçimindeki 4 turlu usulün aynısı: 1. ve 2. tur 400, 3. tur 301, 4. tur en çok oy alan 2 aday arasında en çok oy alan)."
+    },
+    {
+      "id": "anayasa-017",
+      "bolumId": "yasama",
+      "madde": "Madde 75 ve 76",
+      "zorluk": "kolay",
+      "soru": "6771 sayılı Kanun ile yapılan değişiklikler sonrasında TBMM'nin üye sayısı ve milletvekili seçilme yaşı kaçtır?",
+      "secenekler": {
+        "A": "550 milletvekili — 25 yaş",
+        "B": "600 milletvekili — 25 yaş",
+        "C": "600 milletvekili — 18 yaş",
+        "D": "550 milletvekili — 18 yaş",
+        "E": "600 milletvekili — 21 yaş"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 75: TBMM genel oyla seçilen altıyüz milletvekilinden oluşur. Madde 76: Onsekiz yaşını dolduran her Türk milletvekili seçilebilir. (6771 s.K. ile 'yükümlü olduğu askerlik hizmetini yapmamış olanlar' ibaresi 'askerlikle ilişiği olanlar' şeklinde değiştirilmiştir.)",
+      "aciklama": "6771 sayılı Kanun ile milletvekili sayısı 550'den 600'e çıkarılmış, seçilme yaşı 25'ten 18'e indirilmiş ve 'askerlik hizmetini yapmış olma' şartı 'askerlikle ilişiği olmamak' (tecilli/muaf olanların da seçilebilmesi) şeklinde değiştirilmiştir."
+    },
+    {
+      "id": "anayasa-018",
+      "bolumId": "yasama",
+      "madde": "Madde 77 ve 78",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 78. maddesinde düzenlenen TBMM ara seçimleri ile ilgili aşağıdaki kurallardan hangisi doğrudur?",
+      "secenekler": {
+        "A": "Her seçim döneminde en fazla iki defa ara seçim yapılabilir.",
+        "B": "Genel seçimden 24 ay geçmedikçe ara seçime gidilemez.",
+        "C": "Boşalan üyeliklerin sayısı üye tamsayısının yüzde beşini (30 milletvekili) bulduğu hâllerde ara seçimlerin 3 ay içinde yapılmasına karar verilir.",
+        "D": "Genel seçimlere 6 ay kala ara seçim yapılamaz.",
+        "E": "Bir ilin TBMM'de hiç üyesi kalmaması hâlinde dahi genel seçimlere 1 yıl kala ara seçim yapılamaz."
+      },
+      "dogru": "C",
+      "dayanak": "Madde 78: Ara seçim, her seçim döneminde bir defa yapılır ve genel seçimden 30 ay geçmedikçe ara seçime gidilemez. Ancak boşalan üyeliklerin sayısı üye tamsayısının %5'ini bulduğu hallerde ara seçimlerin 3 ay içinde yapılmasına karar verilir. Genel seçimlere 1 yıl kala ara seçim yapılamaz. Ancak bir ilin veya seçim çevresinin TBMM'de üyesinin kalmaması halinde boşalmayı takip eden 90 günden sonraki ilk pazar ara seçim yapılır (1 yıl yasağı bu durumda uygulanmaz).",
+      "aciklama": "Ara seçim kuralları KPSS'nin favorisidir: 1 defa yapılır, 30 ay geçmedikçe yapılamaz, genel seçime 1 yıl kala yapılamaz. %5 (30 vekil) boşalırsa 3 ay içinde yapılır (1 yıl yasağı saklı). Bir ilin hiç üyesi kalmazsa 90 günden sonraki ilk pazar mutlaka yapılır (30 ay ve 1 yıl yasakları işlemez)."
+    },
+    {
+      "id": "anayasa-019",
+      "bolumId": "yasama",
+      "madde": "Madde 83 ve 85",
+      "zorluk": "orta",
+      "soru": "Yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine TBMM tarafından karar verilmesi hâlinde, ilgili milletvekili veya bir başka milletvekili karar tarihinden itibaren kaç gün içinde Anayasa Mahkemesine iptal başvurusunda bulunabilir ve AYM kaç gün içinde kesin karara bağlar?",
+      "secenekler": {
+        "A": "7 gün içinde başvuru — 15 gün içinde kesin karar",
+        "B": "10 gün içinde başvuru — 30 gün içinde kesin karar",
+        "C": "15 gün içinde başvuru — 30 gün içinde kesin karar",
+        "D": "7 gün içinde başvuru — 10 gün içinde kesin karar",
+        "E": "10 gün içinde başvuru — 15 gün içinde kesin karar"
+      },
+      "dogru": "A",
+      "dayanak": "Madde 85: Yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84 üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hallerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde ilgili milletvekili veya bir diğer milletvekili, kararın, Anayasaya, kanuna veya İçtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir. Anayasa Mahkemesi, iptal istemini onbeş gün içerisinde kesin karara bağlar.",
+      "aciklama": "7 gün içinde başvuru, 15 gün içinde AYM kesin kararı! Dikkat: Kesin hüküm giyme veya kısıtlanma (m.84/2) halinde Genel Kurula bildirilmesiyle düşme gerçekleşir ve m.85 kapsamında AYM'ye başvuru yolu öngörülmemiştir; istifa, bağdaşmayan görevde ısrar ve devamsızlıkta AYM'ye 7 gün içinde gidilebilir."
+    },
+    {
+      "id": "anayasa-020",
+      "bolumId": "yasama",
+      "madde": "Madde 87",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 87. maddesine göre TBMM'nin genel ve özel af ilânına karar verebilmesi için gereken nitelikli çoğunluk aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Toplantıya katılanların salt çoğunluğu (en az 151)",
+        "B": "Üye tamsayısının salt çoğunluğu (301)",
+        "C": "Üye tamsayısının beşte üç çoğunluğu (360)",
+        "D": "Üye tamsayısının üçte iki çoğunluğu (400)",
+        "E": "Üye tamsayısının dörtte üç çoğunluğu (450)"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 87: Türkiye Büyük Millet Meclisi üye tamsayısının beşte üç çoğunluğunun kararı ile genel ve özel af ilânına karar vermek (Anayasanın 169 uncu maddesi kapsamındaki orman suçları hariç).",
+      "aciklama": "600 milletvekilinin 3/5'i = 360 oydur. Ayrıca m.169 uyarınca münhasıran orman suçları için genel ve özel af çıkarılamaz."
+    },
+    {
+      "id": "anayasa-021",
+      "bolumId": "yasama",
+      "madde": "Madde 89",
+      "zorluk": "orta",
+      "soru": "6771 sayılı Kanun değişikliğine göre Cumhurbaşkanı tarafından bir kez daha görüşülmek üzere TBMM'ye geri gönderilen bir kanunu TBMM hangi çoğunlukla aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır?",
+      "secenekler": {
+        "A": "Toplantıya katılanların salt çoğunluğuyla (en az 151)",
+        "B": "Üye tamsayısının salt çoğunluğuyla (301)",
+        "C": "Üye tamsayısının beşte üç çoğunluğuyla (360)",
+        "D": "Üye tamsayısının üçte iki çoğunluğuyla (400)",
+        "E": "Üye tamsayısının üçte bir çoğunluğuyla (200)"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 89 (6771 s.K. ile değişik): Cumhurbaşkanı TBMM'ce kabul edilen kanunları 15 gün içinde yayımlar veya geri gönderir (bütçe kanunları hariç). TBMM, geri gönderilen kanunu üye tamsayısının salt çoğunluğu (301) ile aynen kabul ederse, kanun Cumhurbaşkanınca yayımlanır.",
+      "aciklama": "6771 öncesinde TBMM geri gönderilen kanunu basit çoğunlukla (toplantıya katılanların salt çoğunluğuyla) aynen kabul edebiliyordu. 6771 ile bu şart ağırlaştırılarak 'üye tamsayısının salt çoğunluğu (301)' getirildi! Çok kritik bir güncel KPSS sorusudur."
+    },
+    {
+      "id": "anayasa-022",
+      "bolumId": "yasama",
+      "madde": "Madde 93 ve 94",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 93. ve 94. maddelerine göre TBMM'nin çalışma düzeni ve Başkanlık Divanı seçimleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "TBMM her yıl Ekim ayının ilk günü kendiliğinden toplanır.",
+        "B": "Meclis bir yasama yılında en çok üç ay tatil yapabilir.",
+        "C": "TBMM Başkanlık Divanı için bir yasama döneminde iki seçim yapılır; ilk seçilenlerin görev süresi 2 yıldır.",
+        "D": "TBMM Başkanı seçiminde birinci ve ikinci oylamalarda üye tamsayısının 2/3 çoğunluğu (400), üçüncü oylamada salt çoğunluk (301) aranır.",
+        "E": "Siyasi parti grupları TBMM Başkanlığı için aday gösterebilir."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 94: Siyasî parti grupları Başkanlık için aday gösteremezler. Başkanlık seçimi 5 gün içinde aday gösterme ve 5 gün içinde sonuçlandırma suretiyle 4 turlu gizli oyla yapılır.",
+      "aciklama": "TBMM Başkanı seçiminin tarafsızlığını güçlendirmek amacıyla Anayasa m.94, siyasi parti gruplarının Meclis Başkanlığı için aday göstermesini açıkça yasaklamıştır; adaylar şahsen başvurur."
+    },
+    {
+      "id": "anayasa-023",
+      "bolumId": "yasama",
+      "madde": "Madde 96",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 96. maddesine göre TBMM'nin toplantı yeter sayısı ve Anayasa'da başkaca bir hüküm yoksa karar yeter sayısının alt sınırı (600 milletvekili üzerinden) sırasıyla kaçtır?",
+      "secenekler": {
+        "A": "200 — 151",
+        "B": "301 — 151",
+        "C": "184 — 139",
+        "D": "200 — 200",
+        "E": "150 — 101"
+      },
+      "dogru": "A",
+      "dayanak": "Madde 96: Türkiye Büyük Millet Meclisi, yapacağı seçimler dahil bütün işlerinde üye tamsayısının en az üçte biri (200) ile toplanır. Anayasada başkaca bir hüküm yoksa toplantıya katılanların salt çoğunluğu ile karar verir; ancak karar yeter sayısı hiçbir şekilde üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz.",
+      "aciklama": "600 / 3 = 200 (toplantı yeter sayısı). (600 / 4) + 1 = 151 (karar yeter sayısı alt sınırı). 550 milletvekili dönemindeki 184 ve 139 rakamları artık geçersizdir!"
+    },
+    {
+      "id": "anayasa-024",
+      "bolumId": "yasama",
+      "madde": "Madde 98",
+      "zorluk": "kolay",
+      "soru": "6771 sayılı Kanun değişikliğinden sonra TBMM'nin bilgi edinme ve denetim yolları arasında aşağıdakilerden hangisi yer alır ve en geç kaç gün içinde cevaplanır?",
+      "secenekler": {
+        "A": "Gensoru — 10 gün",
+        "B": "Sözlü soru — 15 gün",
+        "C": "Yazılı soru — 15 gün",
+        "D": "Güvenoyu — 7 gün",
+        "E": "Genel soru — 30 gün"
+      },
+      "dogru": "C",
+      "dayanak": "Madde 98 (6771 s.K. ile değişik): TBMM; meclis araştırması, genel görüşme, meclis soruşturması ve yazılı soru yollarıyla bilgi edinme ve denetleme yetkisini kullanır. Yazılı soru, milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yazılı olarak en geç 15 gün içinde cevaplanmak üzere soru sormalarından ibarettir.",
+      "aciklama": "6771 sayılı Kanun ile gensoru ve sözlü soru kaldırılmıştır. Ayrıca yazılı soru Cumhurbaşkanına değil, yalnızca Cumhurbaşkanı yardımcıları ve bakanlara sorulur ve en geç 15 gün içinde cevaplanır."
+    },
+    {
+      "id": "anayasa-025",
+      "bolumId": "yurutme",
+      "madde": "Madde 101",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 101. maddesine göre Cumhurbaşkanlığına aday gösterme usulü ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Yalnızca TBMM'de grubu bulunan siyasi partiler aday gösterebilir.",
+        "B": "Siyasi parti grupları, en son genel seçimde geçerli oyların tek başına veya birlikte en az %5'ini alan siyasi partiler veya en az 100.000 seçmen aday gösterebilir.",
+        "C": "En az 20 milletvekilinin yazılı teklifi yeterlidir.",
+        "D": "En son genel seçimde en az %10 oy alan partiler veya 50.000 seçmen aday gösterebilir.",
+        "E": "Cumhurbaşkanlığına aday olabilmek için 35 yaşını doldurmuş ve en az lise mezunu olmak gerekir."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 101 (6771 s.K. ile değişik): Cumhurbaşkanı, kırk yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından doğrudan halk tarafından seçilir. Siyasi parti grupları, en son genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az %5'ini almış olan siyasi partiler ile en az 100.000 seçmen aday gösterebilir.",
+      "aciklama": "6771 ile 20 milletvekiliyle aday gösterme ve parti ilişiğinin kesilmesi kuralı kaldırıldı; yerine parti grupları, %5 oy alan partiler (tek başına veya birlikte) ve 100.000 seçmen imzası getirildi. Görev süresi 5 yıl, en fazla 2 dönemdir."
+    },
+    {
+      "id": "anayasa-026",
+      "bolumId": "yurutme",
+      "madde": "Madde 104",
+      "zorluk": "zor",
+      "soru": "2709 sayılı Anayasa'nın 104. maddesine göre olağan dönem Cumhurbaşkanlığı kararnameleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir.",
+        "B": "Anayasanın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleri ile dördüncü bölümde yer alan siyasi haklar ve ödevler CBK ile düzenlenemez.",
+        "C": "Sosyal ve ekonomik haklar ve ödevler, Anayasada münhasıran kanunla düzenlenmesi öngörülmedikçe ve kanunda açıkça düzenlenmedikçe CBK ile düzenlenebilir.",
+        "D": "Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde, sonradan çıkarılan Cumhurbaşkanlığı kararnamesi hükümleri uygulanır.",
+        "E": "TBMM'nin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi hükümsüz hâle gelir."
+      },
+      "dogru": "D",
+      "dayanak": "Madde 104/17: Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması halinde, kanun hükümleri uygulanır. Türkiye Büyük Millet Meclisinin aynı konuda kanun çıkarması durumunda, Cumhurbaşkanlığı kararnamesi hükümsüz hale gelir.",
+      "aciklama": "Normlar hiyerarşisinde kanun, olağan dönem CBK'sından üstündür. Çatışma hâlinde daima kanun hükümleri uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz hâle gelir."
+    },
+    {
+      "id": "anayasa-027",
+      "bolumId": "yurutme",
+      "madde": "Madde 105 ve 106",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 105. maddesine göre Cumhurbaşkanı hakkında bir suç işlediği iddiasıyla soruşturma açılması teklifi, soruşturma açılması kararı ve Yüce Divana sevk kararı için gereken TBMM çoğunlukları sırasıyla kaçtır?",
+      "secenekler": {
+        "A": "200 — 301 — 360",
+        "B": "301 — 360 — 400",
+        "C": "301 — 400 — 450",
+        "D": "200 — 360 — 400",
+        "E": "151 — 301 — 400"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 105 (6771 s.K. ile değişik): Soruşturma açılması teklifi üye tamsayısının salt çoğunluğu (301), soruşturma açılması kararı gizli oyla 3/5 (360), Yüce Divana sevk kararı gizli oyla 2/3 (400). (Madde 106 uyarınca CB yardımcıları ve bakanların görevleriyle ilgili suçlarda da aynı çoğunluklar geçerlidir.)",
+      "aciklama": "KPSS'nin altın kuralı: 301 teklif -> 360 soruşturma -> 400 Yüce Divan! 15 kişilik komisyon 2 ay (+1 ay ek süre) rapor hazırlar; Yüce Divan yargılaması 3 ay (+3 ay ek süre) içinde tamamlanır."
+    },
+    {
+      "id": "anayasa-028",
+      "bolumId": "yurutme",
+      "madde": "Madde 106",
+      "zorluk": "zor",
+      "soru": "2709 sayılı Anayasa'nın 106. maddesine göre Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması hâlinde, genel seçime bir yıldan fazla süre kalmışsa aşağıdakilerden hangisi uygulanır?",
+      "secenekler": {
+        "A": "45 gün içinde yalnızca Cumhurbaşkanı seçimi yapılır; seçilen Cumhurbaşkanı TBMM seçim tarihine kadar görevine devam eder ve bu kalan süre Cumhurbaşkanlığı döneminden sayılmaz.",
+        "B": "60 gün içinde hem TBMM hem Cumhurbaşkanı seçimi birlikte yenilenir.",
+        "C": "Cumhurbaşkanı yardımcısı yasama dönemi sonuna kadar Cumhurbaşkanlığı görevini asaleten yürütür.",
+        "D": "45 gün içinde yalnızca Cumhurbaşkanı seçimi yapılır ve bu süre 5 yıllık tam bir dönemden sayılır.",
+        "E": "TBMM kendi içinden yeni Cumhurbaşkanını salt çoğunlukla seçer."
+      },
+      "dogru": "A",
+      "dayanak": "Madde 106/2-3: Cumhurbaşkanlığı makamının boşalması halinde 45 gün içinde Cumhurbaşkanı seçimi yapılır. Genel seçime 1 yıl veya daha az kalmışsa TBMM seçimi de CB seçimi ile birlikte yenilenir. Genel seçime 1 yıldan fazla kalmışsa seçilen CB, TBMM seçim tarihine kadar görevine devam eder ve bu süre dönemden sayılmaz.",
+      "aciklama": "Boşalma hâlinde daima 45 gün içinde seçim yapılır ve yenisi seçilene kadar CB yardımcısı vekâlet eder. 1 yıl veya daha az kaldıysa iki seçim birlikte; 1 yıldan fazla kaldıysa sadece CB seçimi yapılır ve kalan süre iki dönem sınırından sayılmaz."
+    },
+    {
+      "id": "anayasa-029",
+      "bolumId": "yurutme",
+      "madde": "Madde 116",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 116. maddesine göre TBMM ve Cumhurbaşkanı seçimlerinin yenilenmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "TBMM üye tamsayısının salt çoğunluğu (301) ile seçimlerin yenilenmesine karar verebilir.",
+        "B": "TBMM üye tamsayısının beşte üç çoğunluğu (360) ile seçimlerin yenilenmesine karar verebilir ve bu hâlde her iki seçim birlikte yapılır.",
+        "C": "Cumhurbaşkanı yalnızca TBMM seçimlerinin yenilenmesine karar verip kendi görevine devam edebilir.",
+        "D": "Cumhurbaşkanının ikinci döneminde kendisinin seçimlerin yenilenmesine karar vermesi hâlinde bir defa daha aday olabilir.",
+        "E": "Seçimlerin yenilenmesine karar verilen Meclisin yetkileri karar günü derhal sona erer."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 116 (6771 s.K. ile değişik): TBMM üye tamsayısının 3/5 çoğunluğu (360) ile seçimlerin yenilenmesine karar verebilir; bu halde TBMM genel seçimi ile CB seçimi birlikte yapılır. CB'nin ikinci döneminde Meclis tarafından seçimlerin yenilenmesine karar verilmesi halinde CB bir defa daha aday olabilir.",
+      "aciklama": "Dikkat: İkinci dönemde CB'nin tekrar aday olabilmesi için seçim yenileme kararını kendisinin değil, TBMM'nin (360 oyla) alması gerekir! Ayrıca yeni Meclis ve CB göreve başlayıncaya kadar mevcutların yetkileri devam eder."
+    },
+    {
+      "id": "anayasa-030",
+      "bolumId": "yurutme",
+      "madde": "Madde 118",
+      "zorluk": "kolay",
+      "soru": "6771 sayılı Kanun değişikliğinden sonra Millî Güvenlik Kurulunun (MGK) üyeleri arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı yardımcıları",
+        "B": "Adalet ve Dışişleri Bakanları",
+        "C": "İçişleri ve Millî Savunma Bakanları",
+        "D": "Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları",
+        "E": "Jandarma Genel Komutanı"
+      },
+      "dogru": "E",
+      "dayanak": "Madde 118 (6771 s.K. ile değişik): Millî Güvenlik Kurulu; Cumhurbaşkanının başkanlığında, Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı, Kara, Deniz ve Hava Kuvvetleri komutanlarından kurulur.",
+      "aciklama": "6771 sayılı Kanun ile Jandarma Genel Komutanı MGK üyeliğinden çıkarılmıştır. Ayrıca MGK gündemini Cumhurbaşkanı, CB yardımcıları ve Genelkurmay Başkanının önerilerini dikkate alarak belirler."
+    },
+    {
+      "id": "anayasa-031",
+      "bolumId": "yurutme",
+      "madde": "Madde 119",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 119. maddesine göre olağanüstü hâl (OHAL) yönetimi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı, süresi altı ayı geçmemek üzere yurdun tamamında veya bir bölgesinde OHAL ilân edebilir.",
+        "B": "OHAL ilânı kararı verildiği gün Resmî Gazete'de yayımlanır ve aynı gün TBMM'nin onayına sunulur.",
+        "C": "Cumhurbaşkanının talebiyle TBMM her defasında dört ayı geçmemek üzere süreyi uzatabilir; savaş hâlinde dört aylık süre aranmaz.",
+        "D": "OHAL sırasında çıkarılan Cumhurbaşkanlığı kararnameleri üç ay içinde TBMM'de görüşülüp karara bağlanmazsa (savaş ve mücbir sebeplerle TBMM'nin toplanamaması hariç) kendiliğinden yürürlükten kalkar.",
+        "E": "OHAL Cumhurbaşkanlığı kararnamelerine karşı esas bakımından Anayasa Mahkemesinde iptal davası açılabilir."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 119 ve Madde 148/1: Olağanüstü hallerde ve savaş hallerinde çıkarılan Cumhurbaşkanlığı kararnamelerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla Anayasa Mahkemesinde dava açılamaz.",
+      "aciklama": "6771 ile sıkıyönetim tamamen kaldırılmış, tek olağanüstü yönetim usulü OHAL olmuştur (en çok 6 ay ilan, 4'er ay uzatma, OHAL CBK'ları için 3 ay TBMM onay süresi). OHAL CBK'larına karşı AYM'ye dava açılamaz (ancak TBMM'ce kanunlaştığında kanun olarak denetlenebilir)."
+    },
+    {
+      "id": "anayasa-032",
+      "bolumId": "yurutme",
+      "madde": "Madde 123 ve 127",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 123. ve 127. maddelerine göre idare ve mahallî idarelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Kamu tüzelkişiliği yalnızca kanunla kurulabilir; Cumhurbaşkanlığı kararnamesiyle kurulamaz.",
+        "B": "Mahallî idareler; il, belediye ve köy halkının mahallî müşterek ihtiyaçlarını karşılamak üzere kurulan kamu tüzelkişileridir ve seçimleri 5 yılda bir yapılır.",
+        "C": "İdare, kuruluş ve görevleriyle bir bütündür; yalnızca merkezden yönetim esasına dayanır.",
+        "D": "Mahallî idarelerin seçilmiş organlarının organlık sıfatını kaybetmeleri konusundaki kesin kararı İçişleri Bakanlığı verir.",
+        "E": "Bakanlıkların kurulması, kaldırılması, görev ve yetkileri yalnızca kanunla düzenlenir."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 123: Kamu tüzelkişiliği, kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur. Madde 127: Mahallî idareler; il, belediye veya köy halkının mahallî müşterek ihtiyaçlarını karşılamak üzere kuruluş esasları kanunla belirtilen ve karar organları seçmenler tarafından seçilerek oluşturulan kamu tüzelkişileridir. Seçimler 5 yılda bir yapılır; organlık sıfatının kaybı yargı yolu ile olur.",
+      "aciklama": "6771 ile kamu tüzelkişiliği 'kanunla veya Cumhurbaşkanlığı kararnamesiyle' kurulabilir (m.123), bakanlıkların kurulması ve kaldırılması CBK ile düzenlenir (m.106/son). Mahallî idare organlarının kesin görevden alınması yargı kararıyladır; İçişleri Bakanı yalnızca geçici tedbir olarak görevden uzaklaştırabilir (m.127)."
+    },
+    {
+      "id": "anayasa-033",
+      "bolumId": "yargi",
+      "madde": "Madde 138 ve 140",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 138-140. maddelerinde düzenlenen yargı bağımsızlığı ve hâkimlik teminatı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Hâkimler görevlerinde bağımsızdır; Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre hüküm verirler.",
+        "B": "Görülmekte olan bir dava hakkında Yasama Meclisinde yargı yetkisinin kullanılması ile ilgili soru sorulamaz, görüşme yapılamaz.",
+        "C": "Hâkimler ve savcılar azlolunamaz, kendileri istemedikçe Anayasada gösterilen yaştan önce emekliye ayrılamaz.",
+        "D": "Hâkimler ve savcılar altmışbeş yaşını bitirinceye kadar hizmet görürler.",
+        "E": "Bir mahkemenin veya kadronun kaldırılması sebebiyle hâkim ve savcılar aylık ve ödeneklerinden yoksun bırakılabilir."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 139: Hâkimler ve savcılar azlolunamaz, kendileri istemedikçe Anayasada gösterilen yaştan önce emekliye ayrılamaz; bir mahkemenin veya kadronun kaldırılması sebebiyle de olsa, aylık, ödenek ve diğer özlük haklarından yoksun kılınamaz.",
+      "aciklama": "Hâkimlik ve savcılık teminatının en önemli unsurlarından biri, mahkeme veya kadro kaldırılsa dahi aylık, ödenek ve diğer özlük haklarından yoksun bırakılamamalarıdır."
+    },
+    {
+      "id": "anayasa-034",
+      "bolumId": "yargi",
+      "madde": "Madde 146 ve 147",
+      "zorluk": "orta",
+      "soru": "6771 sayılı Kanun değişikliğinden sonra Anayasa Mahkemesinin (AYM) üye sayısı, seçen organlar ve üyelerin görev süresi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": {
+        "A": "17 üye (3 TBMM, 14 Cumhurbaşkanı) — 12 yıl, bir kez seçilebilir",
+        "B": "15 üye (3 TBMM, 12 Cumhurbaşkanı) — 12 yıl, bir kimse iki defa seçilemez",
+        "C": "15 üye (5 TBMM, 10 Cumhurbaşkanı) — 10 yıl, iki kez seçilebilir",
+        "D": "13 üye (7 TBMM, 6 Cumhurbaşkanı) — 4 yıl, bir kez daha seçilebilir",
+        "E": "15 üye (7 TBMM, 8 Cumhurbaşkanı) — 12 yıl, 65 yaş sınırı"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 146 (6771 s.K. ile değişik): Anayasa Mahkemesi 15 üyeden kurulur. TBMM; 2 üyeyi Sayıştay'dan, 1 üyeyi baro başkanlarının gösterdiği serbest avukatlardan seçer (toplam 3). Cumhurbaşkanı; 3 Yargıtay, 2 Danıştay, 3 YÖK'ün gösterdiği öğretim üyeleri ve 4 doğrudan atama ile 12 üye seçer. Madde 147: Üyeler 12 yıl için seçilir, bir kimse iki defa seçilemez, 65 yaşını doldurunca emekliye ayrılır.",
+      "aciklama": "6771 ile askerî yüksek yargı (Askerî Yargıtay ve AYİM) kaldırıldığı için AYM üye sayısı 17'den 15'e düşmüştür: 3 TBMM + 12 Cumhurbaşkanı. AYM üyesi seçilmek için 45 yaşını doldurmuş olmak gerekir."
+    },
+    {
+      "id": "anayasa-035",
+      "bolumId": "yargi",
+      "madde": "Madde 148",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 148. maddesine göre Anayasa Mahkemesinin görevleri ve Yüce Divan sıfatıyla yargılama yetkisi konusunda aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden AİHS kapsamındaki herhangi birinin kamu gücü tarafından ihlal edildiği iddiasıyla AYM'ye bireysel başvuruda bulunabilir.",
+        "B": "TBMM Başkanı, Cumhurbaşkanı, CB yardımcıları ve bakanlar görevleriyle ilgili suçlardan dolayı Yüce Divan sıfatıyla AYM'de yargılanır.",
+        "C": "Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanır.",
+        "D": "Yüce Divan kararlarına karşı yeniden inceleme başvurusu yapılabilir; Genel Kurulun yeniden inceleme sonucunda verdiği kararlar kesindir.",
+        "E": "Jandarma Genel Komutanı görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanır."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 148/6-7 (6771 s.K. ile değişik): Yüce Divanda yargılanacaklar arasında Jandarma Genel Komutanı 6771 sayılı Kanun ile çıkarılmıştır. Ayrıca milletlerarası andlaşmalar hakkında Anayasaya aykırılık iddiasıyla AYM'ye başvurulamaz.",
+      "aciklama": "6771 sayılı Kanun ile hem MGK'dan (m.118) hem de Yüce Divanda yargılanacaklar listesinden (m.148) Jandarma Genel Komutanı çıkarılmıştır! Sınavlarda çok sık sorulan ikiz bir bilgidir."
+    },
+    {
+      "id": "anayasa-036",
+      "bolumId": "yargi",
+      "madde": "Madde 149",
+      "zorluk": "zor",
+      "soru": "2709 sayılı Anayasa'nın 149. maddesine göre Anayasa Mahkemesi Genel Kurulunun toplantı yeter sayısı ve siyasi partilerin kapatılmasına veya Anayasa değişikliğinde iptale karar verebilmesi için gereken oy çoğunluğu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Başkan + en az 10 üye ile toplanır — Toplantıya katılanların 2/3 oy çokluğu",
+        "B": "Başkan + en az 12 üye ile toplanır — Üye tamsayısının 2/3 oy çokluğu",
+        "C": "Başkan + en az 10 üye ile toplanır — Toplantıya katılanların salt çoğunluğu",
+        "D": "Başkan + en az 8 üye ile toplanır — Toplantıya katılanların 3/5 oy çokluğu",
+        "E": "Başkan + en az 11 üye ile toplanır — Üye tamsayısının 3/5 oy çokluğu"
+      },
+      "dogru": "A",
+      "dayanak": "Madde 149 (6771 s.K. ile değişik): Genel Kurul, Mahkeme Başkanının veya belirleyeceği başkanvekilinin başkanlığında en az on üye ile toplanır. Anayasa değişikliklerinde iptale, siyasî partilerin kapatılmasına ya da Devlet yardımından yoksun bırakılmasına karar verilebilmesi için toplantıya katılan üyelerin üçte iki (2/3) oy çokluğu şarttır.",
+      "aciklama": "6771 ile AYM üye sayısı 15'e inince Genel Kurul toplantı yeter sayısı da 'en az 12 üye'den 'en az 10 üye'ye (Başkan hariç) indirilmiştir. Bölümler ise başkanvekili + 4 üye ile toplanır. Karar yeter sayısı kural olarak katılanların salt çoğunluğu, anayasa değişikliği iptali ve parti kapatmada katılanların 2/3'üdür."
+    },
+    {
+      "id": "anayasa-037",
+      "bolumId": "yargi",
+      "madde": "Madde 150 ve 151",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 148, 150 ve 151. maddelerine göre kanunların şekil bozukluğuna dayalı iptal davasını kimler ve Resmî Gazete'de yayımlanmasından itibaren kaç gün içinde açabilir?",
+      "secenekler": {
+        "A": "Cumhurbaşkanı, en fazla üyeye sahip iki siyasi parti grubu ve TBMM üye tamsayısının 1/5'i — 60 gün içinde",
+        "B": "Yalnızca Cumhurbaşkanı ve TBMM üye tamsayısının 1/5'i (120 milletvekili) — 10 gün içinde",
+        "C": "Yalnızca Cumhurbaşkanı — 10 gün içinde",
+        "D": "Cumhurbaşkanı ve TBMM üye tamsayısının 1/3'ü (200 milletvekili) — 15 gün içinde",
+        "E": "Cumhurbaşkanı, TBMM Başkanı ve en fazla üyeye sahip iki siyasi parti grubu — 10 gün içinde"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 148/2: Şekil bozukluğuna dayalı iptal davası (kanunlar ve Anayasa değişiklikleri için) Cumhurbaşkanı veya TBMM üyelerinin beşte biri (120) tarafından, Resmî Gazete'de yayımlandığı tarihten itibaren on gün içinde açılabilir. Madde 150-151: Esas yönünden iptal davası ise 60 gün içinde Cumhurbaşkanı, TBMM'de en fazla üyeye sahip iki siyasi parti grubu ve TBMM üye tamsayısının en az 1/5'i (120) tarafından açılabilir.",
+      "aciklama": "Dikkat: Şekil bozukluğu davasında (10 gün) siyasi parti grupları dava açamaz; yalnızca Cumhurbaşkanı ve 120 milletvekili (1/5) açabilir! Ayrıca def'i (itiraz) yoluyla şekil bozukluğu ileri sürülemez."
+    },
+    {
+      "id": "anayasa-038",
+      "bolumId": "yargi",
+      "madde": "Madde 152 ve 153",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 152. maddesinde düzenlenen 'itiraz yolu (somut norm denetimi)' ile ilgili olarak Anayasa Mahkemesinin karar verme süresi ve işin esastan reddi hâlinde aynı kanun hükmüne karşı yeniden başvuru yasağı süresi sırasıyla ne kadardır?",
+      "secenekler": {
+        "A": "3 ay — 5 yıl",
+        "B": "5 ay — 10 yıl",
+        "C": "6 ay — 10 yıl",
+        "D": "5 ay — 5 yıl",
+        "E": "2 ay — 10 yıl"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 152: Anayasa Mahkemesi, işin kendisine gelişinden başlamak üzere beş ay içinde kararını verir ve açıklar. Bu süre içinde karar verilmezse mahkeme davayı yürürlükteki kanun hükümlerine göre sonuçlandırır. AYM'nin işin esasına girerek verdiği ret kararının Resmî Gazete'de yayımlanmasından sonra on yıl geçmedikçe aynı kanun hükmünün Anayasaya aykırılığı iddiasıyla tekrar başvuruda bulunulamaz.",
+      "aciklama": "Somut norm denetiminde 5 ay karar süresi + 10 yıl yeniden başvuru yasağı! Ayrıca m.153 uyarınca AYM kararları kesindir, yasama-yürütme-yargı ile idareyi ve gerçek/tüzel kişileri bağlar, iptal kararları geriye yürümez."
+    },
+    {
+      "id": "anayasa-039",
+      "bolumId": "yargi",
+      "madde": "Madde 154, 155 ve 158",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 154, 155 ve 158. maddelerine göre yüksek mahkemelerin oluşumuyla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Yargıtay üyelerinin tamamını Cumhurbaşkanı seçer.",
+        "B": "Danıştay üyelerinin dörtte üçünü (3/4) HSK, dörtte birini (1/4) Cumhurbaşkanı seçer.",
+        "C": "Uyuşmazlık Mahkemesinin başkanını Yargıtay Genel Kurulu kendi üyeleri arasından seçer.",
+        "D": "Yargıtay Cumhuriyet Başsavcısını HSK seçer.",
+        "E": "Danıştay üyelerinin tamamını TBMM seçer."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 154: Yargıtay üyelerini HSK seçer; Yargıtay Cumhuriyet Başsavcısı ve vekilini Cumhurbaşkanı, Yargıtay Genel Kurulunun gösterdiği 5'er aday arasından 4 yıl için seçer. Madde 155: Danıştay üyelerinin 3/4'ü HSK, 1/4'ü Cumhurbaşkanı tarafından seçilir. Madde 158: Uyuşmazlık Mahkemesi Başkanlığını AYM'ce kendi üyeleri arasından görevlendirilen üye yapar.",
+      "aciklama": "Yargıtay üyelerinin tamamı HSK tarafından; Danıştay üyelerinin 3/4'ü HSK ve 1/4'ü Cumhurbaşkanı tarafından seçilir. Uyuşmazlık Mahkemesinin başkanı ise Anayasa Mahkemesi üyeleri arasından görevlendirilir."
+    },
+    {
+      "id": "anayasa-040",
+      "bolumId": "yargi",
+      "madde": "Madde 159 ve 160",
+      "zorluk": "kolay",
+      "soru": "6771 sayılı Kanun değişikliğinden sonra Hâkimler ve Savcılar Kurulunun (HSK) toplam üye sayısı, daire sayısı ve üyelerin seçimi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": {
+        "A": "22 asıl 12 yedek üye — 3 daire",
+        "B": "13 üye — 2 daire (Adalet Bakanı başkan, Adalet Bakanlığı Müsteşarı tabiî üye, 4 üye Cumhurbaşkanı, 7 üye TBMM)",
+        "C": "15 üye — 2 daire (Adalet Bakanı başkan, 6 üye Cumhurbaşkanı, 8 üye TBMM)",
+        "D": "13 üye — 3 daire (5 üye Cumhurbaşkanı, 6 üye TBMM, 2 doğal üye)",
+        "E": "11 üye — 2 daire (4 üye Cumhurbaşkanı, 5 üye TBMM, 2 doğal üye)"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 159 (6771 s.K. ile değişik): Hâkimler ve Savcılar Kurulu onüç üyeden oluşur; iki daire halinde çalışır. Kurulun Başkanı Adalet Bakanıdır. Adalet Bakanlığı Müsteşarı Kurulun tabiî üyesidir. Kurulun dört üyesini Cumhurbaşkanı, yedi üyesini TBMM seçer. Üyeler dört yıl için seçilir; süresi biten üyeler bir kez daha seçilebilir.",
+      "aciklama": "6771 ile 'Yüksek' kelimesi kaldırılarak adı HSK oldu; üye sayısı 22+12'den 13'e, daire sayısı 3'ten 2'ye indi (2 doğal + 4 CB + 7 TBMM = 13). Ayrıca HSK'nın meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamaz."
+    },
+    {
+      "id": "anayasa-041",
+      "bolumId": "mali-son",
+      "madde": "Madde 161",
+      "zorluk": "orta",
+      "soru": "6771 sayılı Kanun ile değişik 2709 sayılı Anayasa'nın 161. maddesine göre Cumhurbaşkanı bütçe kanun teklifini mali yılbaşından en az kaç gün önce TBMM'ye sunar ve Bütçe Komisyonu kaç gün içinde kabul eder?",
+      "secenekler": {
+        "A": "75 gün önce sunar — 55 gün içinde kabul eder",
+        "B": "60 gün önce sunar — 45 gün içinde kabul eder",
+        "C": "90 gün önce sunar — 60 gün içinde kabul eder",
+        "D": "75 gün önce sunar — 45 gün içinde kabul eder",
+        "E": "45 gün önce sunar — 30 gün içinde kabul eder"
+      },
+      "dogru": "A",
+      "dayanak": "Madde 161 (6771 s.K. ile değişik): Cumhurbaşkanı bütçe kanun teklifini, malî yılbaşından en az yetmişbeş gün önce, Türkiye Büyük Millet Meclisine sunar. Bütçe teklifi Bütçe Komisyonunda görüşülür. Komisyonun ellibeş gün içinde kabul edeceği metin Genel Kurulda görüşülür ve malî yılbaşına kadar karara bağlanır.",
+      "aciklama": "Bütçe kanun teklifi: 75 gün önce CB sunar -> 55 gün Bütçe Komisyonu -> mali yılbaşına kadar Genel Kurul! Ayrıca bütçe kanunu Cumhurbaşkanı tarafından TBMM'ye geri gönderilemez (m.89)."
+    },
+    {
+      "id": "anayasa-042",
+      "bolumId": "mali-son",
+      "madde": "Madde 161",
+      "zorluk": "zor",
+      "soru": "6771 sayılı Kanun ile değişik 2709 sayılı Anayasa'nın 161. maddesine göre, bütçe kanununun süresinde yürürlüğe konulamaması ve geçici bütçe kanununun da çıkarılamaması hâlinde yeni bütçe kanunu kabul edilinceye kadar ne uygulanır?",
+      "secenekler": {
+        "A": "Cumhurbaşkanlığı kararnamesi ile yeni bütçe yürürlüğe konulur.",
+        "B": "Bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.",
+        "C": "Bir önceki yılın bütçesi hiçbir artış yapılmadan aynen uygulanır.",
+        "D": "TBMM seçimleri kendiliğinden yenilenir.",
+        "E": "Sayıştayın hazırladığı geçici harcama cetveli uygulanır."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 161/4 (6771 s.K. ile değişik): Bütçe kanununun süresinde yürürlüğe konulamaması halinde, geçici bütçe kanunu çıkarılır. Geçici bütçe kanununun da çıkarılamaması durumunda, yeni bütçe kanunu kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.",
+      "aciklama": "6771 sayılı Kanun ile getirilen en önemli mali hükümlerden biridir: Geçici bütçe dahi çıkarılamazsa devlet hizmetlerinin aksamaması için bir önceki yılın bütçesi yeniden değerleme oranında artırılarak uygulanır."
+    },
+    {
+      "id": "anayasa-043",
+      "bolumId": "mali-son",
+      "madde": "Madde 161 ve 160",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 161. maddesine göre kesinhesap kanunu teklifi ilgili olduğu malî yılın sonundan başlayarak en geç kaç ay içinde Cumhurbaşkanı tarafından TBMM'ye sunulur ve Sayıştay genel uygunluk bildirimini kaç gün içinde TBMM'ye sunar?",
+      "secenekler": {
+        "A": "6 ay içinde CB sunar — Sayıştay en geç 75 gün içinde sunar",
+        "B": "3 ay içinde CB sunar — Sayıştay en geç 60 gün içinde sunar",
+        "C": "6 ay içinde CB sunar — Sayıştay en geç 55 gün içinde sunar",
+        "D": "7 ay içinde CB sunar — Sayıştay en geç 75 gün içinde sunar",
+        "E": "4 ay içinde CB sunar — Sayıştay en geç 90 gün içinde sunar"
+      },
+      "dogru": "A",
+      "dayanak": "Madde 161/son: Kesinhesap kanunu teklifi, ilgili olduğu malî yılın sonundan başlayarak en geç altı ay içinde Cumhurbaşkanı tarafından TBMM'ye sunulur. Sayıştay genel uygunluk bildirimini, ilişkin olduğu kesinhesap kanun teklifinin verilmesinden başlayarak en geç yetmişbeş gün içinde Meclise sunar.",
+      "aciklama": "6771 ile kesinhesap sunma süresi 7 aydan 6 aya indirilmiştir! Sayıştayın genel uygunluk bildirim süresi ise 75 gün olarak korunmuştur. Ayrıca m.160 uyarınca Sayıştay kararlarına karşı 15 gün içinde bir defaya mahsus karar düzeltme istenebilir, idari yargıya gidilemez."
+    },
+    {
+      "id": "anayasa-044",
+      "bolumId": "mali-son",
+      "madde": "Madde 166",
+      "zorluk": "orta",
+      "soru": "2010 tarihli 5982 sayılı Kanun ile 2709 sayılı Anayasa'nın 166. maddesine eklenen ve ekonomik ve sosyal politikaların oluşturulmasında istişarî nitelikte görüş bildirmekle görevli anayasal kurul aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Devlet Planlama Teşkilatı",
+        "B": "Ekonomik ve Sosyal Konsey",
+        "C": "Yüksek Planlama Kurulu",
+        "D": "Devlet Denetleme Kurulu",
+        "E": "Rekabet Kurulu"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 166/son (5982 s.K. ek fıkra): Ekonomik ve sosyal politikaların oluşturulmasında Cumhurbaşkanına (6771 değişikliği öncesi Hükümete) istişarî nitelikte görüş bildirmek amacıyla Ekonomik ve Sosyal Konsey kurulur.",
+      "aciklama": "Ekonomik ve Sosyal Konsey 2010 Anayasa değişikliği ile anayasal statü kazanmıştır ve istişarî (danışma) nitelikte görev yapar."
+    },
+    {
+      "id": "anayasa-045",
+      "bolumId": "mali-son",
+      "madde": "Madde 169",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 169. maddesinde yer alan ormanların korunmasına ilişkin özel güvence uyarınca aşağıdakilerden hangisi kesinlikle yasaklanmıştır?",
+      "secenekler": {
+        "A": "Orman köylüsünün desteklenmesi için kanun çıkarılması",
+        "B": "Münhasıran orman suçları için genel ve özel af çıkarılması",
+        "C": "Devlet ormanlarının Devletçe yönetilmesi ve işletilmesi",
+        "D": "Ormanlara zarar verebilecek faaliyetlere izin verilmemesi",
+        "E": "Yanan ormanların yerinde yeni orman yetiştirilmesi"
+      },
+      "dogru": "B",
+      "dayanak": "Madde 169/3: Münhasıran orman suçları için genel ve özel af çıkarılamaz. Ormanları yakmak, ormanı yok etmek veya daraltmak amacıyla işlenen suçlar genel ve özel af kapsamına alınamaz.",
+      "aciklama": "TBMM 3/5 çoğunlukla (360) genel ve özel af ilan edebilir; ancak m.87 ve m.169 birlikte okunduğunda orman suçları bu yetkinin tek anayasal istisnasıdır!"
+    },
+    {
+      "id": "anayasa-046",
+      "bolumId": "mali-son",
+      "madde": "Madde 174",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 174. maddesiyle Anayasaya aykırılığı iddia edilemeyeceği güvence altına alınan 'İnkılâp Kanunları' (8 kanun) arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": {
+        "A": "Tevhidi Tedrisat Kanunu (1924)",
+        "B": "Şapka İktisası Hakkında Kanun (1925)",
+        "C": "Tekke ve Zaviyelerle Türbelerin Seddine Dair Kanun (1925)",
+        "D": "Yeni Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun (1928)",
+        "E": "Soyadı Kanunu (1934)"
+      },
+      "dogru": "E",
+      "dayanak": "Madde 174'te sayılan 8 İnkılâp Kanunu: 1) Tevhidi Tedrisat, 2) Şapka İktisası, 3) Tekke ve Zaviyeler, 4) Türk Medeni Kanunu'yla kabul edilen evlenme akdinin evlendirme memuru önünde yapılacağına dair hüküm, 5) Beynelmilel Erkamın Kabulü, 6) Türk Harflerinin Kabulü, 7) Efendi, Bey, Paşa gibi lâkap ve unvanların kaldırılması, 8) Bazı kisvelerin giyilemeyeceğine dair kanun.",
+      "aciklama": "KPSS'nin klasik çeldiricisi! 'Efendi, Bey, Paşa gibi lâkap ve unvanların kaldırılmasına dair kanun' m.174'te yer alır; ancak 'Soyadı Kanunu' 174. maddedeki 8 inkılap kanunu listesinde YER ALMAZ!"
+    },
+    {
+      "id": "anayasa-047",
+      "bolumId": "mali-son",
+      "madde": "Madde 175",
+      "zorluk": "orta",
+      "soru": "2709 sayılı Anayasa'nın 175. maddesine göre Anayasa değişikliği teklifi, oylama usulü ve kabul çoğunluklarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Anayasanın değiştirilmesi TBMM üye tamsayısının en az üçte biri (200 milletvekili) tarafından yazıyla teklif edilebilir.",
+        "B": "Anayasa değişikliği teklifleri Genel Kurulda iki defa görüşülür (ivedilikle görüşülemez).",
+        "C": "Değiştirme teklifinin kabulü Meclis üye tamsayısının en az beşte üç çoğunluğunun (360) gizli oyuyla mümkündür.",
+        "D": "Teklif 360 ile 399 arasında bir oyla kabul edilirse ve Cumhurbaşkanı Meclise geri göndermezse zorunlu olarak halkoyuna sunulur.",
+        "E": "Teklif üye tamsayısının üçte iki çoğunluğuyla (400 ve üzeri) kabul edilirse Cumhurbaşkanı kanunu halkoyuna sunamaz, doğrudan onaylamak zorundadır."
+      },
+      "dogru": "E",
+      "dayanak": "Madde 175: Teklif 2/3 (400 ve üzeri) çoğunlukla kabul edildiğinde Cumhurbaşkanı kanunu onaylayıp yayımlayabileceği gibi, bir kez daha görüşülmek üzere TBMM'ye geri gönderebilir veya isteğe bağlı olarak halkoylamasına sunabilir.",
+      "aciklama": "360–399 oy (3/5 ile 2/3 arası): CB geri göndermezse ZORUNLU referandum. 400+ oy (2/3 ve üzeri): CB onaylayabilir, geri gönderebilir veya İSTEĞE BAĞLI referanduma sunabilir. İki görüşme arasında 48 saatlik serinleme süresi vardır (İçtüzük)."
+    },
+    {
+      "id": "anayasa-048",
+      "bolumId": "mali-son",
+      "madde": "Madde 176",
+      "zorluk": "kolay",
+      "soru": "2709 sayılı Anayasa'nın 176. maddesine göre 'Başlangıç' metni ve 'madde kenar başlıkları'nın Anayasa metnine dâhil olup olmaması konusunda doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Hem Başlangıç metni hem de madde kenar başlıkları Anayasa metnine dâhildir.",
+        "B": "Başlangıç metni Anayasa metnine dâhildir; madde kenar başlıkları Anayasa metnine dâhil değildir.",
+        "C": "Başlangıç metni Anayasa metnine dâhil değildir; madde kenar başlıkları dâhildir.",
+        "D": "Ne Başlangıç metni ne de madde kenar başlıkları Anayasa metnine dâhildir.",
+        "E": "Yalnızca ilk üç maddenin kenar başlıkları Anayasa metnine dâhildir."
+      },
+      "dogru": "B",
+      "dayanak": "Madde 176: Anayasanın dayandığı temel görüş ve ilkeleri belirten başlangıç kısmı, Anayasa metnine dahildir. Madde kenar başlıkları, sadece ilgili oldukları maddelerin konusunu ve maddeler arasındaki sıralama ve bağlantıyı gösterir. Bu başlıklar, Anayasa metninden sayılmaz.",
+      "aciklama": "Anayasa'nın Başlangıç kısmı metne DÂHİLDİR (bağlayıcıdır), ancak madde kenar başlıkları yalnızca yol göstericidir ve Anayasa metnine DÂHİL DEĞİLDİR."
+    }
+  ]
+}

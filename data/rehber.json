@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "baslik": "2709 Sayılı Türkiye Cumhuriyeti Anayasası Rehberi",
+    "kaynak": "mevzuat.gov.tr — 6771 sayılı Kanun dâhil güncel metin"
+  },
+  "cogunluklar": [
+    {
+      "sayi": "151",
+      "oran": "Üye Tamsayısının 1/4'ünün 1 Fazlası",
+      "tur": "Karar Yeter Sayısı Alt Sınırı",
+      "madde": "m. 96",
+      "aciklama": "Toplantıya katılanların salt çoğunluğu hiçbir şekilde 151'den az olamaz (olağan kanunlar, yasama dokunulmazlığının kaldırılması, milletvekilliğinin düşmesi vb.)."
+    },
+    {
+      "sayi": "200",
+      "oran": "Üye Tamsayısının 1/3'ü",
+      "tur": "Toplantı Yeter Sayısı & Anayasa Değişikliği Teklifi",
+      "madde": "m. 96, m. 175",
+      "aciklama": "TBMM yapacağı seçimler dâhil bütün işlerinde en az 200 milletvekili ile toplanır. Anayasa değişikliği en az 200 milletvekilinin yazılı teklifiyle önerilir."
+    },
+    {
+      "sayi": "301",
+      "oran": "Üye Tamsayısının Salt Çoğunluğu",
+      "tur": "Salt Çoğunluk",
+      "madde": "m. 89, 94, 105, 106",
+      "aciklama": "Cumhurbaşkanının geri gönderdiği kanunun aynen kabulü (6771), CB / CB yardımcısı / bakan hakkında soruşturma açılması teklifi, TBMM Başkanı & Kamu Başdenetçisi 3. tur seçimi, TBMM'nin devamsızlık nedeniyle üyeliği düşürmesi (m.84)."
+    },
+    {
+      "sayi": "360",
+      "oran": "Üye Tamsayısının 3/5'i",
+      "tur": "Nitelikli Çoğunluk (Beşte Üç)",
+      "madde": "m. 87, 105, 106, 116, 159, 175",
+      "aciklama": "Genel ve özel af ilânı, TBMM'nin seçimlerin yenilenmesine karar vermesi, CB / CB yardımcısı / bakan hakkında soruşturma açılması kararı (gizli oy), Anayasa değişikliğinin zorunlu referandumla kabul alt sınırı (360–399), HSK ve AYM üye seçiminde 2. tur."
+    },
+    {
+      "sayi": "400",
+      "oran": "Üye Tamsayısının 2/3'ü",
+      "tur": "Nitelikli Çoğunluk (Üçte İki)",
+      "madde": "m. 94, 105, 106, 146, 159, 175",
+      "aciklama": "CB / CB yardımcısı / bakanın Yüce Divana sevki (gizli oy), Anayasa değişikliğinin ihtiyari referandum/onay sınırı (400+), TBMM Başkanı & Kamu Başdenetçisi 1. ve 2. tur, AYM ve HSK üye seçiminde 1. tur."
+    }
+  ],
+  "sureler": [
+    { "sure": "24 saat", "konu": "Arama ve el koyma yazılı emrinin hâkim onayına sunulması", "madde": "m. 20, 21, 22" },
+    { "sure": "48 saat", "konu": "Bireysel suçlarda gözaltı üst sınırı; hâkimin el koyma onay kararı; Anayasa değişikliğinde 2 görüşme arası serinleme süresi", "madde": "m. 19, 20, 21, 175" },
+    { "sure": "4 gün", "konu": "Toplu olarak işlenen suçlarda gözaltı üst sınırı", "madde": "m. 19" },
+    { "sure": "5 gün", "konu": "TBMM Başkanlığına aday gösterme süresi ve adaylık sonrası seçimin tamamlanma süresi", "madde": "m. 94" },
+    { "sure": "7 gün", "konu": "Yasama dokunulmazlığının kaldırılması veya üyeliğin düşmesine karşı AYM'ye başvuru süresi", "madde": "m. 85" },
+    { "sure": "10 gün", "konu": "Kanunların ve Anayasa değişikliklerinin şekil bozukluğu nedeniyle AYM'de iptal davası süresi", "madde": "m. 148" },
+    { "sure": "15 gün", "konu": "CB'nin kanunları yayımlama/geri gönderme süresi; yazılı soru cevap süresi; AYM'nin m.85 karar süresi; TBMM ara verme üst sınırı; Sayıştay karar düzeltme süresi", "madde": "m. 85, 89, 93, 98, 160" },
+    { "sure": "30 gün", "konu": "HSK üyeliğinin görev süresi dolmadan önceki seçim süresi ve boşalma sonrası yeni üye seçimi; TBMM komisyon soruşturma sonrası görüşme takvimi", "madde": "m. 159" },
+    { "sure": "45 gün", "konu": "Cumhurbaşkanlığı makamının boşalması hâlinde yeni Cumhurbaşkanı seçimi süresi", "madde": "m. 106" },
+    { "sure": "55 gün", "konu": "Bütçe kanun teklifinin TBMM Bütçe Komisyonunda kabul edilme süresi", "madde": "m. 161" },
+    { "sure": "60 gün", "konu": "Kanun, CBK ve TBMM İçtüzüğüne karşı AYM'de esas bakımından doğrudan iptal davası süresi", "madde": "m. 151" },
+    { "sure": "75 gün", "konu": "Bütçe kanun teklifinin mali yılbaşından önce TBMM'ye sunulma süresi; Sayıştayın genel uygunluk bildirimini sunma süresi", "madde": "m. 161" },
+    { "sure": "90 gün", "konu": "Bir ilin TBMM'de hiç üyesi kalmaması hâlinde boşalmayı takip eden 90 günden sonraki ilk pazar ara seçim", "madde": "m. 78" },
+    { "sure": "2 ay (+1 ay)", "konu": "Meclis soruşturma komisyonunun (15 üye) rapor hazırlama süresi", "madde": "m. 105" },
+    { "sure": "3 ay", "konu": "TBMM'nin bir yasama yılında tatil üst sınırı; %5 boşalmada ara seçim süresi; OHAL CBK'larının TBMM'de görüşülme süresi; Yüce Divan yargılama süresi (+3 ay ek)", "madde": "m. 78, 93, 105, 119" },
+    { "sure": "4 ay", "konu": "OHAL süresinin CB talebiyle TBMM tarafından her defasında uzatılabileceği üst sınır (savaş hâlinde aranmaz)", "madde": "m. 119" },
+    { "sure": "5 ay", "konu": "AYM'nin itiraz yolunda (somut norm denetimi) karar verme süresi", "madde": "m. 152" },
+    { "sure": "6 ay", "konu": "Cumhurbaşkanının OHAL ilân edebileceği üst süre; Kesinhesap kanunu teklifinin mali yıl sonundan itibaren TBMM'ye sunulma süresi", "madde": "m. 119, 161" },
+    { "sure": "1 yıl", "konu": "Savaş sebebiyle seçimlerin geriye bırakılma süresi; seçim kanunu değişikliklerinin uygulanmama süresi; genel seçime kala ara seçim yasağı", "madde": "m. 67, 78" },
+    { "sure": "2 yıl", "konu": "TBMM Başkanlık Divanı ilk devre görev süresi", "madde": "m. 94" },
+    { "sure": "30 ay", "konu": "Genel seçimden sonra ara seçime gidilebilmesi için geçmesi gereken asgari süre", "madde": "m. 78" },
+    { "sure": "4 yıl", "konu": "HSK üyeleri, Kamu Başdenetçisi, Yargıtay Cumhuriyet Başsavcısı, AYM Başkanı görev süreleri", "madde": "m. 74, 146, 154, 159" },
+    { "sure": "5 yıl", "konu": "TBMM ve Cumhurbaşkanı görev süresi (en fazla 2 dönem); Mahallî idare seçim dönemi", "madde": "m. 77, 101, 127" },
+    { "sure": "10 yıl", "konu": "İtiraz yolunda esastan ret kararı sonrası aynı kanun hükmüne karşı yeniden başvuru yasağı", "madde": "m. 152" },
+    { "sure": "12 yıl", "konu": "Anayasa Mahkemesi üyelerinin görev süresi (bir kimse iki defa seçilemez, 65 yaş sınırı)", "madde": "m. 147" }
+  ],
+  "kurullar": [
+    {
+      "kurum": "Türkiye Büyük Millet Meclisi (TBMM)",
+      "uye": "600 Milletvekili",
+      "secim": "Genel oyla 5 yılda bir (Cumhurbaşkanlığı seçimiyle aynı gün)",
+      "not": "Seçilme yaşı 18, askerlikle ilişiği olmamak (m.75–77).",
+      "madde": "m. 75–77"
+    },
+    {
+      "kurum": "Anayasa Mahkemesi (AYM)",
+      "uye": "15 Üye (2 Bölüm + Genel Kurul)",
+      "secim": "3 TBMM (2 Sayıştay, 1 avukat) + 12 Cumhurbaşkanı (3 Yargıtay, 2 Danıştay, 3 YÖK, 4 doğrudan)",
+      "not": "Görev süresi 12 yıl (1 kez), 45 yaş şartı, 65 yaş emeklilik. Genel Kurul en az 10 üye + Başkan ile toplanır.",
+      "madde": "m. 146–149"
+    },
+    {
+      "kurum": "Hâkimler ve Savcılar Kurulu (HSK)",
+      "uye": "13 Üye (2 Daire)",
+      "secim": "Başkan Adalet Bakanı + Tabiî üye Adalet Bakanlığı Müsteşarı* + 4 Cumhurbaşkanı + 7 TBMM",
+      "not": "Görev süresi 4 yıl (1 kez daha seçilebilir). *2709 m.159 metninde 'Müsteşar' yazar; uygulamada ilgili Bakan Yardımcısı katılır.",
+      "madde": "m. 159"
+    },
+    {
+      "kurum": "Yüksek Seçim Kurulu (YSK)",
+      "uye": "7 Asıl + 4 Yedek Üye (11 Üye)",
+      "secim": "6 üye Yargıtay, 5 üye Danıştay Genel Kurullarınca kendi üyeleri arasından gizli oyla",
+      "not": "Kararları kesindir, yargı yolu kapalıdır. Başkan ve başkanvekilini kendi aralarından seçerler.",
+      "madde": "m. 79"
+    },
+    {
+      "kurum": "Millî Güvenlik Kurulu (MGK)",
+      "uye": "CB + CB Yardımcıları + 4 Bakan + 4 Komutan",
+      "secim": "CB başkanlığında: CB yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları; Genelkurmay Başkanı, Kara, Deniz, Hava Kuvvetleri Komutanları",
+      "not": "6771 ile Jandarma Genel Komutanı çıkarılmıştır. Kararları tavsiye niteliğindedir.",
+      "madde": "m. 118"
+    },
+    {
+      "kurum": "Yargıtay",
+      "uye": "Üyelerinin tamamı HSK tarafından seçilir",
+      "secim": "Başkanını kendi üyeleri 4 yıl için seçer. Cumhuriyet Başsavcısı ve vekilini CB, Yargıtay'ın gösterdiği 5'er adaydan 4 yıl için seçer.",
+      "not": "Adliye mahkemelerince verilen kararların son inceleme merciidir.",
+      "madde": "m. 154"
+    },
+    {
+      "kurum": "Danıştay",
+      "uye": "3/4 HSK + 1/4 Cumhurbaşkanı",
+      "secim": "Başkan, Başsavcı, başkanvekilleri ve daire başkanlarını kendi üyeleri 4 yıl için seçer.",
+      "not": "İdari mahkemelerce verilen kararların son inceleme merciidir.",
+      "madde": "m. 155"
+    },
+    {
+      "kurum": "Uyuşmazlık Mahkemesi",
+      "uye": "Başkanı AYM üyesidir",
+      "secim": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümler.",
+      "not": "Başkanlığını AYM'nin kendi üyeleri arasından görevlendirdiği üye yapar.",
+      "madde": "m. 158"
+    },
+    {
+      "kurum": "Sayıştay",
+      "uye": "Başkan ve üyeleri TBMM seçer",
+      "secim": "Merkezi yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarını TBMM adına denetler.",
+      "not": "Kesin kararlarına karşı 15 gün içinde bir kez karar düzeltme istenebilir; idari yargıya gidilemez.",
+      "madde": "m. 160"
+    }
+  ],
+  "degisiklikler6771": [
+    { "konu": "Yürütme Erki (m.8)", "eski": "Cumhurbaşkanı ve Bakanlar Kurulu", "yeni": "Yalnızca Cumhurbaşkanı (Başbakanlık ve Bakanlar Kurulu kaldırıldı)" },
+    { "konu": "Yargı Yetkisi (m.9)", "eski": "Bağımsız mahkemelerce", "yeni": "Bağımsız ve tarafsız mahkemelerce" },
+    { "konu": "Milletvekili Sayısı & Yaş (m.75–76)", "eski": "550 milletvekili, 25 yaş, askerlik yapmış olmak", "yeni": "600 milletvekili, 18 yaş, askerlikle ilişiği olmamak" },
+    { "konu": "Seçim Süresi (m.77)", "eski": "TBMM 4 yılda bir, CB 5 yılda bir", "yeni": "TBMM ve CB seçimleri 5 yılda bir aynı gün birlikte" },
+    { "konu": "Geri Gönderilen Kanun (m.89)", "eski": "Basit çoğunlukla aynen kabul", "yeni": "Üye tamsayısının salt çoğunluğu (301) ile aynen kabul" },
+    { "konu": "TBMM Denetim Yolları (m.98)", "eski": "Soru, gensoru, genel görüşme, meclis araştırması, meclis soruşturması", "yeni": "Gensoru ve sözlü soru kalktı; yazılı soru (15 gün), genel görüşme, meclis araştırması, meclis soruşturması" },
+    { "konu": "Cumhurbaşkanı Parti İlişiği (m.101)", "eski": "Seçilenin partisi ile ilişiği kesilir", "yeni": "Parti ilişiği kesilmez; parti üyesi ve genel başkanı olabilir" },
+    { "konu": "CBK Yetkisi (m.104)", "eski": "Bakanlar Kurulu KHK çıkarırdı (yetki kanunuyla)", "yeni": "KHK kalktı; CB doğrudan yürütme konularında CBK çıkarır" },
+    { "konu": "Sıkıyönetim & OHAL (m.119)", "eski": "OHAL ve Sıkıyönetim (CB başkanlığında Bakanlar Kurulu)", "yeni": "Sıkıyönetim kalktı; tek başına CB en çok 6 ay OHAL ilan eder" },
+    { "konu": "MGK & Yüce Divan (m.118, 148)", "eski": "Jandarma Genel Komutanı dâhildi", "yeni": "Jandarma Genel Komutanı hem MGK'dan hem Yüce Divandan çıkarıldı" },
+    { "konu": "AYM & Askerî Yargı (m.142, 146, 149)", "eski": "17 üye, Genel Kurul 12 üye, Askerî Yargıtay/AYİM vardı", "yeni": "15 üye, Genel Kurul 10 üye; disiplin mahkemeleri dışında askerî mahkemeler kaldırıldı" },
+    { "konu": "HSK (m.159)", "eski": "HSYK — 22 asıl 12 yedek, 3 daire", "yeni": "HSK — 13 üye (2 doğal + 4 CB + 7 TBMM), 2 daire" },
+    { "konu": "Geçici Bütçe (m.161)", "eski": "Çıkarılamazsa özel mekanizma yoktu", "yeni": "Geçici bütçe de çıkarılamazsa önceki yıl bütçesi yeniden değerleme oranında artırılarak uygulanır" }
+  ],
+  "maddeler": [
+    { "no": "1", "bolum": "Genel Esaslar", "baslik": "Devletin şekli", "metin": "Türkiye Devleti bir Cumhuriyettir." },
+    { "no": "2", "bolum": "Genel Esaslar", "baslik": "Cumhuriyetin nitelikleri", "metin": "Türkiye Cumhuriyeti, toplumun huzuru, millî dayanışma ve adalet anlayışı içinde, insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıçta belirtilen temel ilkelere dayanan, demokratik, lâik ve sosyal bir hukuk Devletidir." },
+    { "no": "3", "bolum": "Genel Esaslar", "baslik": "Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti", "metin": "Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türkçedir. Bayrağı, şekli kanununda belirtilen, beyaz ay yıldızlı al bayraktır. Millî marşı 'İstiklâl Marşı'dır. Başkenti Ankara'dır." },
+    { "no": "4", "bolum": "Genel Esaslar", "baslik": "Değiştirilemeyecek hükümler", "metin": "Anayasanın 1 inci maddesindeki Devletin şeklinin Cumhuriyet olduğu hakkındaki hüküm ile, 2 nci maddesindeki Cumhuriyetin nitelikleri ve 3 üncü maddesi hükümleri değiştirilemez ve değiştirilmesi teklif edilemez." },
+    { "no": "6", "bolum": "Genel Esaslar", "baslik": "Egemenlik", "metin": "Egemenlik, kayıtsız şartsız Milletindir. Egemenliğin kullanılması, hiçbir surette hiçbir kişiye, zümreye veya sınıfa bırakılamaz. Hiçbir kimse veya organ kaynağını Anayasadan almayan bir Devlet yetkisi kullanamaz." },
+    { "no": "7", "bolum": "Genel Esaslar", "baslik": "Yasama yetkisi", "metin": "Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisinindir. Bu yetki devredilemez." },
+    { "no": "8", "bolum": "Genel Esaslar", "baslik": "Yürütme yetkisi ve görevi", "metin": "Yürütme yetkisi ve görevi, Cumhurbaşkanı tarafından, Anayasaya ve kanunlara uygun olarak kullanılır ve yerine getirilir. (6771 s.K.)" },
+    { "no": "9", "bolum": "Genel Esaslar", "baslik": "Yargı yetkisi", "metin": "Yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır. (6771 s.K.)" },
+    { "no": "10", "bolum": "Genel Esaslar", "baslik": "Kanun önünde eşitlik", "metin": "Herkes dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir. Kadın-erkek eşitliği ile çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri, malûl ve gaziler için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz." },
+    { "no": "11", "bolum": "Genel Esaslar", "baslik": "Anayasanın bağlayıcılığı ve üstünlüğü", "metin": "Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır. Kanunlar Anayasaya aykırı olamaz." },
+    { "no": "13", "bolum": "Temel Haklar", "baslik": "Temel hak ve hürriyetlerin sınırlanması", "metin": "Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Bu sınırlamalar Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz." },
+    { "no": "15", "bolum": "Temel Haklar", "baslik": "Temel hak ve hürriyetlerin kullanılmasının durdurulması", "metin": "Savaş, seferberlik veya olağanüstü hallerde durumun gerektirdiği ölçüde haklar durdurulabilir. Ancak çekirdek haklara (yaşama hakkı, din-vicdan-düşünce açıklamaya zorlanamama, suç ve cezaların geçmişe yürütülememesi, masumiyet karinesi) dokunulamaz." },
+    { "no": "19", "bolum": "Temel Haklar", "baslik": "Kişi hürriyeti ve güvenliği", "metin": "Yakalanan veya tutuklanan kişi, yol süresi hariç bireysel suçlarda en geç 48 saat, toplu işlenen suçlarda en çok 4 gün içinde hâkim önüne çıkarılır. Yakalama veya tutuklama yakınlarına derhal bildirilir." },
+    { "no": "20", "bolum": "Temel Haklar", "baslik": "Özel hayatın gizliliği ve kişisel veriler", "metin": "Herkes kişisel verilerinin korunmasını isteme hakkına sahiptir. Gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı emri 24 saat içinde hâkim onayına sunulur; hâkim kararını 48 saat içinde açıklar." },
+    { "no": "38", "bolum": "Temel Haklar", "baslik": "Suç ve cezalara ilişkin esaslar", "metin": "Kanunsuz suç ve ceza olmaz. Masumiyet karinesi, ceza sorumluluğunun şahsiliği, kanuna aykırı delil yasağı, sözleşmeden doğan yükümlülükten dolayı özgürlükten alıkonulamama, ölüm cezası ve genel müsadere yasağı, idarenin hürriyeti kısıtlayıcı yaptırım yasağı." },
+    { "no": "53", "bolum": "Temel Haklar", "baslik": "Toplu iş sözleşmesi ve toplu sözleşme hakkı", "metin": "İşçiler ve işverenler toplu iş sözleşmesi, memurlar ve diğer kamu görevlileri toplu sözleşme hakkına sahiptir. Memur toplu sözleşmesindeki uyuşmazlıklarda Kamu Görevlileri Hakem Kurulu kararları kesindir." },
+    { "no": "67", "bolum": "Temel Haklar", "baslik": "Seçme, seçilme ve siyasi faaliyette bulunma", "metin": "18 yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir. Er-erbaşlar, askerî öğrenciler ve (taksirli suçlar hariç) cezaevindeki hükümlüler oy kullanamaz. Seçim kanunu değişiklikleri 1 yıl içinde yapılacak seçimlerde uygulanmaz." },
+    { "no": "74", "bolum": "Temel Haklar", "baslik": "Dilekçe, bilgi edinme ve Kamu Denetçisine başvurma", "metin": "Vatandaşlar ve karşılıklılık esasıyla Türkiye'de ikamet eden yabancılar dilekçe hakkına sahiptir. Kamu Başdenetçisi TBMM tarafından gizli oyla 4 yıl için seçilir." },
+    { "no": "75", "bolum": "Yasama", "baslik": "TBMM'nin kuruluşu", "metin": "Türkiye Büyük Millet Meclisi genel oyla seçilen altıyüz milletvekilinden oluşur. (6771 s.K.)" },
+    { "no": "76", "bolum": "Yasama", "baslik": "Milletvekili seçilme yeterliliği", "metin": "Onsekiz yaşını dolduran her Türk milletvekili seçilebilir. En az ilkokul mezunu olmak, kısıtlı olmamak, askerlikle ilişiği olmamak, kasıtlı suçtan toplam 1 yıl veya daha fazla hapis giymemiş olmak şarttır." },
+    { "no": "77", "bolum": "Yasama", "baslik": "TBMM ve Cumhurbaşkanının seçim dönemi", "metin": "TBMM ve Cumhurbaşkanlığı seçimleri 5 yılda bir aynı günde yapılır. Süresi biten milletvekili yeniden seçilebilir." },
+    { "no": "78", "bolum": "Yasama", "baslik": "Seçimlerin geriye bırakılması ve ara seçimler", "metin": "Savaş sebebiyle seçimler 1 yıl geriye bırakılabilir. Ara seçim her dönemde 1 kez, 30 ay geçmeden ve genel seçime 1 yıl kala yapılamaz. %5 boşalmada 3 ay içinde, bir ilin hiç üyesi kalmazsa 90 günden sonraki ilk pazar yapılır." },
+    { "no": "83", "bolum": "Yasama", "baslik": "Yasama dokunulmazlığı ve sorumsuzluğu", "metin": "Sorumsuzluk (oy, söz, düşünce) mutlaktır, kaldırılamaz ve ömür boyu sürer. Dokunulmazlık (tutulma, sorguya çekilme, tutuklanma, yargılanma yasağı) Meclis kararıyla kaldırılabilir; ağır cezayı gerektiren suçüstü ve m.14 halleri hariçtir." },
+    { "no": "85", "bolum": "Yasama", "baslik": "İptal istemi (Dokunulmazlık / Üyelik düşmesi)", "metin": "TBMM kararının alındığı tarihten itibaren 7 gün içinde ilgili veya başka bir milletvekili AYM'ye başvurabilir; AYM 15 gün içinde kesin karara bağlar." },
+    { "no": "87", "bolum": "Yasama", "baslik": "TBMM'nin görev ve yetkileri", "metin": "Kanun koymak, değiştirmek ve kaldırmak; bütçe ve kesinhesap kanun tekliflerini görüşmek ve kabul etmek; para basılmasına ve savaş ilânına karar vermek; milletlerarası andlaşmaların onaylanmasını uygun bulmak; 3/5 (360) çoğunlukla genel ve özel af ilânına karar vermek." },
+    { "no": "89", "bolum": "Yasama", "baslik": "Kanunların Cumhurbaşkanınca yayımlanması", "metin": "Cumhurbaşkanı kanunları 15 gün içinde yayımlar veya (bütçe hariç) geri gönderir. TBMM geri gönderilen kanunu üye tamsayısının salt çoğunluğu (301) ile aynen kabul ederse Cumhurbaşkanı yayımlar. (6771 s.K.)" },
+    { "no": "93", "bolum": "Yasama", "baslik": "Toplanma ve tatil", "metin": "TBMM her yıl Ekim ayının ilk günü kendiliğinden toplanır. Bir yasama yılında en çok 3 ay tatil yapabilir; ara verme 15 günü geçemez." },
+    { "no": "94", "bolum": "Yasama", "baslik": "Başkanlık Divanı", "metin": "Yasama döneminde 2 seçim yapılır (ilk devre 2 yıl). Siyasi parti grupları Başkanlık için aday gösteremez. Seçim 4 turlu gizli oyla yapılır (1-2. tur 400, 3. tur 301, 4. tur en çok oy)." },
+    { "no": "96", "bolum": "Yasama", "baslik": "Toplantı ve karar yeter sayısı", "metin": "Toplantı yeter sayısı üye tamsayısının 1/3'ü (200); karar yeter sayısı katılanların salt çoğunluğu, ancak en az üye tamsayısının 1/4'ünün 1 fazlası (151)." },
+    { "no": "98", "bolum": "Yasama", "baslik": "TBMM'nin bilgi edinme ve denetim yolları", "metin": "Meclis araştırması, genel görüşme, meclis soruşturması ve yazılı soru. Yazılı soru CB yardımcıları ve bakanlara sorulur ve en geç 15 gün içinde cevaplanır. (Gensoru ve sözlü soru 6771 ile kalktı.)" },
+    { "no": "101", "bolum": "Yürütme", "baslik": "Cumhurbaşkanı adaylığı ve seçimi", "metin": "40 yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından 5 yıl için seçilir (en fazla 2 defa). Parti grupları, %5 oy alan partiler veya 100.000 seçmen aday gösterebilir." },
+    { "no": "104", "bolum": "Yürütme", "baslik": "Cumhurbaşkanının görev ve yetkileri & CBK", "metin": "Devletin başıdır, yürütme yetkisi ona aittir. Yürütme yetkisine ilişkin konularda CBK çıkarabilir. Kişi hakları ve siyasi haklar CBK ile düzenlenemez. Kanun ile CBK çatışırsa kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur." },
+    { "no": "105", "bolum": "Yürütme", "baslik": "Cumhurbaşkanının cezai sorumluluğu", "metin": "Soruşturma teklifi 301, soruşturma açılması 360 (gizli oy), 15 kişilik komisyon 2+1 ay, Yüce Divana sevk 400 (gizli oy). Yüce Divan yargılaması 3+3 ay içinde tamamlanır." },
+    { "no": "106", "bolum": "Yürütme", "baslik": "CB yardımcıları, bakanlar ve vekâlet", "metin": "CB makamı boşalırsa 45 gün içinde seçim yapılır; genel seçime 1 yıldan fazla varsa kalan süre dönemden sayılmaz. CB yardımcıları ve bakanlar TBMM önünde ant içer; görev suçlarında 301-360-400 usulü uygulanır. Bakanlıkların kurulması/kaldırılması CBK ile düzenlenir." },
+    { "no": "116", "bolum": "Yürütme", "baslik": "TBMM ve CB seçimlerinin yenilenmesi", "metin": "TBMM üye tamsayısının 3/5'i (360) ile veya CB tek başına seçimlerin yenilenmesine karar verebilir; her iki seçim birlikte yapılır. CB'nin 2. döneminde TBMM seçimlerin yenilenmesine karar verirse CB bir defa daha aday olabilir." },
+    { "no": "118", "bolum": "Yürütme", "baslik": "Millî Güvenlik Kurulu", "metin": "CB başkanlığında; CB yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı, Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur. Jandarma Genel Komutanı 6771 ile çıkarılmıştır." },
+    { "no": "119", "bolum": "Yürütme", "baslik": "Olağanüstü hâl yönetimi", "metin": "CB süresi 6 ayı geçmemek üzere OHAL ilan edebilir; aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur. Uzatma CB talebiyle TBMM tarafından her defasında en çok 4 ay. OHAL CBK'ları 3 ay içinde TBMM'de görüşülmezse yürürlükten kalkar." },
+    { "no": "123", "bolum": "Yürütme", "baslik": "İdarenin bütünlüğü ve kamu tüzelkişiliği", "metin": "İdare kuruluş ve görevleriyle bir bütündür; merkezden yönetim ve yerinden yönetim esaslarına dayanır. Kamu tüzelkişiliği kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur." },
+    { "no": "127", "bolum": "Yürütme", "baslik": "Mahallî idareler", "metin": "İl, belediye ve köy kamu tüzelkişileridir. Seçimler 5 yılda bir yapılır. Organlık sıfatının kaybı yargı kararıyladır; İçişleri Bakanı geçici tedbir olarak görevden uzaklaştırabilir." },
+    { "no": "146", "bolum": "Yargı", "baslik": "Anayasa Mahkemesinin kuruluşu", "metin": "15 üyeden oluşur: 3 üye TBMM (2 Sayıştay, 1 baro avukat), 12 üye Cumhurbaşkanı (3 Yargıtay, 2 Danıştay, 3 YÖK, 4 doğrudan). 45 yaş şartı, 12 yıl görev, 1 kez seçilme." },
+    { "no": "148", "bolum": "Yargı", "baslik": "AYM'nin görev ve yetkileri", "metin": "Kanun, CBK ve İçtüzük denetimi; Anayasa değişikliklerini sadece şekil yönünden (10 gün) denetleme; bireysel başvuru; Yüce Divan yargılaması. Milletlerarası andlaşmalar ve OHAL CBK'larına karşı AYM'ye gidilemez." },
+    { "no": "149", "bolum": "Yargı", "baslik": "AYM çalışma ve yargılama usulü", "metin": "2 bölüm (başkanvekili + 4 üye) ve Genel Kurul (Başkan + en az 10 üye). Anayasa değişikliği iptali ve siyasi parti kapatma/yardım kesmede toplantıya katılanların 2/3 çoğunluğu aranır." },
+    { "no": "151", "bolum": "Yargı", "baslik": "İptal davası açma süresi", "metin": "Kanun, CBK ve TBMM İçtüzüğüne karşı esas bakımından doğrudan iptal davası 60 gün içinde (CB, en çok üyeli 2 parti grubu, 120 mv); kanun ve Anayasa değişikliği şekil bozukluğu davası 10 gün içinde (CB veya 120 mv) açılır." },
+    { "no": "152", "bolum": "Yargı", "baslik": "İtiraz yolu (Somut norm denetimi)", "metin": "Davaya bakan mahkemenin başvurusu üzerine AYM 5 ay içinde karar verir. Esastan ret kararından sonra 10 yıl geçmedikçe aynı hüküm için tekrar başvurulamaz." },
+    { "no": "159", "bolum": "Yargı", "baslik": "Hâkimler ve Savcılar Kurulu (HSK)", "metin": "13 üye, 2 daire. Adalet Bakanı başkan, Adalet Bakanlığı Müsteşarı tabiî üye, 4 üye CB, 7 üye TBMM tarafından 4 yıl için seçilir (1 kez daha seçilebilir). Meslekten çıkarma dışındaki kararlarına yargı yolu kapalıdır." },
+    { "no": "161", "bolum": "Mali ve Son Hükümler", "baslik": "Bütçe ve kesinhesap", "metin": "CB bütçe teklifini mali yılbaşından en az 75 gün önce sunar; Bütçe Komisyonu 55 günde kabul eder. Süresinde çıkmazsa geçici bütçe; o da çıkmazsa önceki yıl bütçesi yeniden değerleme oranında artırılarak uygulanır. Kesinhesap 6 ay içinde CB, genel uygunluk bildirimi 75 gün içinde Sayıştay tarafından sunulur." },
+    { "no": "169", "bolum": "Mali ve Son Hükümler", "baslik": "Ormanların korunması", "metin": "Münhasıran orman suçları için genel ve özel af çıkarılamaz. Yanan ormanların yerinde yeni orman yetiştirilir, başka tarım ve hayvancılık yapılamaz." },
+    { "no": "174", "bolum": "Mali ve Son Hükümler", "baslik": "İnkılâp kanunlarının korunması", "metin": "8 İnkılâp Kanununun Anayasaya aykırı olduğu anlaşılamaz ve yorumlanamaz (Tevhidi Tedrisat, Şapka, Tekke-Zaviye, Medeni Nikâh, Beynelmilel Erkam, Türk Harfleri, Lâkap ve Unvanlar, Bazı Kisveler). Soyadı Kanunu bu listede yer almaz." },
+    { "no": "175", "bolum": "Mali ve Son Hükümler", "baslik": "Anayasanın değiştirilmesi", "metin": "En az 1/3 (200) milletvekili yazılı teklif, 2 görüşme (48 saat serinleme), gizli oylama. 360–399 oy (3/5–2/3): CB geri göndermezse zorunlu halkoylaması. 400+ oy (2/3+): CB onaylayabilir, geri gönderebilir veya isteğe bağlı halkoylamasına sunabilir." },
+    { "no": "176", "bolum": "Mali ve Son Hükümler", "baslik": "Başlangıç ve kenar başlıkları", "metin": "Başlangıç kısmı Anayasa metnine dâhildir; madde kenar başlıkları ise Anayasa metninden sayılmaz." }
+  ]
+}

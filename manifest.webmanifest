@@ -1,0 +1,53 @@
+{
+  "name": "KPSS 2709 Anayasa Soru Bankası",
+  "short_name": "KPSS 2709",
+  "description": "2709 Sayılı Türkiye Cumhuriyeti Anayasası (6771 dâhil güncel) kaynaklı, çevrimdışı çalışan Android uyumlu KPSS Soru Bankası ve Rehberi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14213D",
+  "theme_color": "#14213D",
+  "lang": "tr",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "KPSS Deneme Başlat",
+      "short_name": "Deneme",
+      "url": "./#deneme",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "2709 Rehber",
+      "short_name": "Rehber",
+      "url": "./#rehber",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Soru Ekle",
+      "short_name": "Ekle",
+      "url": "./#ekle",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

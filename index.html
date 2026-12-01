@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>KPSS 2709 Anayasa Soru Bankası &amp; Rehberi</title>
+  <meta name="description" content="2709 Sayılı Türkiye Cumhuriyeti Anayasası (6771 sayılı Kanun dâhil güncel) kaynaklı, çevrimdışı çalışan, tamamen Android telefondan çözülüp geliştirilebilen KPSS Soru Bankası ve Rehberi." />
+  <meta name="theme-color" content="#14213D" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sticky Top App Bar -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a href="#calis" class="brand" id="brand-home" aria-label="Ana Sayfa">
+          <span class="brand-badge" aria-hidden="true">2709</span>
+          <div class="brand-text">
+            <span class="brand-title">KPSS Anayasa</span>
+            <span class="brand-sub">T.C. Anayasası · 6771 Güncel</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (shown >= 860px) -->
+        <nav class="desktop-nav" aria-label="Ana Gezinme">
+          <button type="button" class="nav-btn active" data-tab="calis" id="dnav-calis">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Çalış</span>
+          </button>
+          <button type="button" class="nav-btn" data-tab="defterim" id="dnav-defterim">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>Defterim</span>
+            <span class="nav-badge hidden" id="dbadge-wrong">0</span>
+          </button>
+          <button type="button" class="nav-btn" data-tab="rehber" id="dnav-rehber">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span>2709 Rehber</span>
+          </button>
+          <button type="button" class="nav-btn" data-tab="ekle" id="dnav-ekle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            <span>Soru Ekle</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn hidden" id="btn-install-pwa" title="Android Ana Ekrana Yükle" aria-label="Uygulamayı Yükle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="btn-theme-toggle" title="Karanlık / Aydınlık Mod" aria-label="Tema Değiştir">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-container" id="main-container">
+      <!-- TAB 1: ÇALIŞ (Konu Testleri + KPSS Deneme Modu) -->
+      <section class="tab-view active" id="view-calis" aria-labelledby="heading-calis">
+        <div class="hero-card">
+          <div class="hero-top">
+            <div>
+              <p class="eyebrow">2709 Sayılı T.C. Anayasası · mevzuat.gov.tr</p>
+              <h1 id="heading-calis">KPSS Anayasa Soru Bankası</h1>
+              <p class="hero-desc">6771 sayılı Kanun dâhil güncel madde metinleriyle 5 şıklı (A–E) sorular, 4 yanlış 1 doğru net hesabı ve telefondan doğrudan GitHub güncelleme.</p>
+            </div>
+            <div class="hero-metrics" aria-label="Çalışma Özeti">
+              <div class="metric-item">
+                <span class="metric-val mono" id="stat-total-questions">0</span>
+                <span class="metric-lbl">Soru</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val mono" id="stat-solved-count">0</span>
+                <span class="metric-lbl">Çözülen</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val mono" id="stat-accuracy">%0</span>
+                <span class="metric-lbl">Başarı</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exam-launcher" id="deneme-panel">
+            <div class="exam-launcher-header">
+              <div>
+                <h2>Süreli KPSS Deneme Modu</h2>
+                <p>4 yanlış 1 doğruyu götürür · Süre sonunda net karnesi ve konu analizi</p>
+              </div>
+              <span class="chip chip-crimson">4Y = 1D Net</span>
+            </div>
+            <div class="exam-controls">
+              <div class="segmented" role="group" aria-label="Deneme Soru Sayısı">
+                <button type="button" class="seg-btn active" data-exam-count="15" id="exam-opt-15">15 Soru · 18 dk</button>
+                <button type="button" class="seg-btn" data-exam-count="30" id="exam-opt-30">30 Soru · 35 dk</button>
+                <button type="button" class="seg-btn" data-exam-count="48" id="exam-opt-all">Tümü · 55 dk</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-lg" id="btn-start-exam">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <span>Denemeyi Başlat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <div>
+            <h2>Konu Testleri (6 Bölüm)</h2>
+            <p class="section-sub">Her soruda anında doğru cevap, resmî madde dayanağı ve KPSS açıklaması</p>
+          </div>
+          <div class="quick-actions-row">
+            <button type="button" class="btn btn-outline btn-sm" id="btn-quick-mixed">Karışık Alıştırma</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-filter-unsolved">Çözülmemişler</button>
+          </div>
+        </div>
+
+        <div class="topics-grid" id="topics-grid">
+          <!-- Populated dynamically from data/anayasa.json -->
+        </div>
+
+        <div class="local-banner hidden" id="local-changes-banner">
+          <div class="local-banner-text">
+            <strong>Cihazında kaydedilmiş yerel soru değişiklikleri var.</strong>
+            <span>GitHub reposuna aktarmak için Soru Ekle sekmesini kullanabilirsin.</span>
+          </div>
+          <button type="button" class="btn btn-sm btn-outline" id="btn-goto-sync">GitHub'a Gönder</button>
+        </div>
+      </section>
+
+      <!-- TAB 2: DEFTERİM (Yanlışlarım, Favorilerim, İstatistikler) -->
+      <section class="tab-view" id="view-defterim" aria-labelledby="heading-defterim">
+        <div class="page-head">
+          <h1 id="heading-defterim">Çalışma Defterim</h1>
+          <p>Yanlış yaptığın soruları tekrar çöz, favori maddelerini biriktir ve bölüm bazlı gelişimini takip et.</p>
+        </div>
+
+        <div class="subtabs" role="tablist" aria-label="Defterim Sekmeleri">
+          <button type="button" class="subtab active" data-subtab="yanlislar" role="tab" aria-selected="true" id="subtab-yanlislar">
+            Yanlışlarım <span class="pill mono" id="count-yanlislar">0</span>
+          </button>
+          <button type="button" class="subtab" data-subtab="favoriler" role="tab" aria-selected="false" id="subtab-favoriler">
+            Favorilerim <span class="pill mono" id="count-favoriler">0</span>
+          </button>
+          <button type="button" class="subtab" data-subtab="analiz" role="tab" aria-selected="false" id="subtab-analiz">
+            İstatistik &amp; Geçmiş
+          </button>
+        </div>
+
+        <div class="subtab-panel active" id="panel-yanlislar">
+          <div class="action-bar" id="wrong-actions">
+            <button type="button" class="btn btn-primary" id="btn-solve-wrongs">Yanlışlarımı Tekrar Çöz</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-wrongs">Listeyi Temizle</button>
+          </div>
+          <div class="question-list" id="wrong-list"></div>
+        </div>
+
+        <div class="subtab-panel" id="panel-favoriler">
+          <div class="action-bar" id="fav-actions">
+            <button type="button" class="btn btn-primary" id="btn-solve-favs">Favorilerimi Çöz</button>
+          </div>
+          <div class="question-list" id="fav-list"></div>
+        </div>
+
+        <div class="subtab-panel" id="panel-analiz">
+          <div class="stats-summary-grid" id="stats-summary-grid"></div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Bölüm Bazlı Başarı</h3>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-progress">İlerlemeyi Sıfırla</button>
+            </div>
+            <div class="section-progress-list" id="section-progress-list"></div>
+          </div>
+          <div class="card">
+            <div class="card-head">
+              <h3>Son KPSS Denemeleri</h3>
+            </div>
+            <div class="exam-history-list" id="exam-history-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: 2709 ANAYASA REHBERİ -->
+      <section class="tab-view" id="view-rehber" aria-labelledby="heading-rehber">
+        <div class="page-head">
+          <h1 id="heading-rehber">2709 Anayasa Rehberi</h1>
+          <p>6771 sayılı Kanun dâhil güncel TBMM çoğunlukları, anayasal süreler, kurul sayıları ve madde arama.</p>
+        </div>
+
+        <div class="subtabs scrollable" role="tablist" aria-label="Rehber Bölümleri">
+          <button type="button" class="subtab active" data-guide-tab="maddeler" id="gtab-maddeler">Madde Arama</button>
+          <button type="button" class="subtab" data-guide-tab="cogunluklar" id="gtab-cogunluklar">TBMM Çoğunlukları</button>
+          <button type="button" class="subtab" data-guide-tab="sureler" id="gtab-sureler">Süreler</button>
+          <button type="button" class="subtab" data-guide-tab="kurullar" id="gtab-kurullar">Üye Sayıları</button>
+          <button type="button" class="subtab" data-guide-tab="degisiklik6771" id="gtab-6771">6771 Özeti</button>
+        </div>
+
+        <div class="guide-panel active" id="gpanel-maddeler">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="guide-search-input" placeholder="Madde no (örn. 104, 159) veya kavram ara (örn. OHAL, af, HSK)..." autocomplete="off" />
+          </div>
+          <div class="filter-chips" id="guide-section-chips"></div>
+          <div class="articles-list" id="guide-articles-list"></div>
+        </div>
+
+        <div class="guide-panel" id="gpanel-cogunluklar">
+          <div class="info-callout">
+            <strong>600 Milletvekili Üzerinden Güncel Hesap:</strong> 6771 sayılı Kanun ile TBMM üye tamsayısı 600 olmuştur. Aşağıdaki tüm nitelikli çoğunluklar 600 üzerinden hesaplanmıştır.
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="table-cogunluklar">
+              <thead>
+                <tr>
+                  <th>Sayı</th>
+                  <th>Oran &amp; Tür</th>
+                  <th>Madde</th>
+                  <th>Uygulandığı İşlemler</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="guide-panel" id="gpanel-sureler">
+          <div class="search-box compact">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="sure-search-input" placeholder="Süre veya konu filtrele (örn. 15 gün, bütçe, AYM, OHAL)..." autocomplete="off" />
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="table-sureler">
+              <thead>
+                <tr>
+                  <th>Süre</th>
+                  <th>Anayasal Hüküm / İşlem</th>
+                  <th>Madde</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="guide-panel" id="gpanel-kurullar">
+          <div class="cards-stack" id="guide-kurullar-list"></div>
+        </div>
+
+        <div class="guide-panel" id="gpanel-degisiklik6771">
+          <div class="table-wrap">
+            <table class="data-table" id="table-6771">
+              <thead>
+                <tr>
+                  <th>Konu</th>
+                  <th>6771 Öncesi (Eski)</th>
+                  <th>6771 Sonrası (Güncel)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: TELEFONDAN SORU EKLE & GITHUB API -->
+      <section class="tab-view" id="view-ekle" aria-labelledby="heading-ekle">
+        <div class="page-head">
+          <h1 id="heading-ekle">Telefondan Soru Ekle &amp; GitHub</h1>
+          <p>Bilgisayarsız olarak yeni 5 şıklı soru ekle, mevcut soruları düzenle ve tek tıkla <code>suleymankar/KPSSv2</code> reposundaki <code>data/anayasa.json</code> dosyasına commit et.</p>
+        </div>
+
+        <div class="subtabs" role="tablist" aria-label="Editör Sekmeleri">
+          <button type="button" class="subtab active" data-editor-tab="form" id="etab-form">Yeni / Düzenle</button>
+          <button type="button" class="subtab" data-editor-tab="liste" id="etab-liste">Soru Listesi <span class="pill mono" id="count-editor-list">0</span></button>
+          <button type="button" class="subtab" data-editor-tab="github" id="etab-github">GitHub &amp; JSON</button>
+        </div>
+
+        <!-- Editor Subtab 1: Question Form -->
+        <div class="editor-panel active" id="epanel-form">
+          <form class="card editor-form" id="question-form">
+            <div class="card-head">
+              <h2 id="form-mode-title">Yeni 5 Şıklı Soru Ekle</h2>
+              <button type="button" class="btn btn-ghost btn-sm hidden" id="btn-cancel-edit">Düzenlemeyi İptal Et</button>
+            </div>
+            <input type="hidden" id="q-id" />
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="q-bolum">Anayasa Bölümü</label>
+                <select id="q-bolum" required></select>
+              </div>
+              <div class="field">
+                <label for="q-zorluk">Zorluk</label>
+                <select id="q-zorluk" required>
+                  <option value="kolay">Kolay</option>
+                  <option value="orta" selected>Orta</option>
+                  <option value="zor">Zor</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-madde">İlgili Madde No (örn. Madde 104)</label>
+              <input type="text" id="q-madde" placeholder="Madde 104" required />
+            </div>
+
+            <div class="field">
+              <label for="q-soru">Soru Metni</label>
+              <textarea id="q-soru" rows="3" placeholder="2709 sayılı Anayasa'ya göre..." required></textarea>
+            </div>
+
+            <div class="options-editor-grid">
+              <div class="field">
+                <label for="q-opt-A">A Şıkkı</label>
+                <input type="text" id="q-opt-A" placeholder="A seçeneği" required />
+              </div>
+              <div class="field">
+                <label for="q-opt-B">B Şıkkı</label>
+                <input type="text" id="q-opt-B" placeholder="B seçeneği" required />
+              </div>
+              <div class="field">
+                <label for="q-opt-C">C Şıkkı</label>
+                <input type="text" id="q-opt-C" placeholder="C seçeneği" required />
+              </div>
+              <div class="field">
+                <label for="q-opt-D">D Şıkkı</label>
+                <input type="text" id="q-opt-D" placeholder="D seçeneği" required />
+              </div>
+              <div class="field">
+                <label for="q-opt-E">E Şıkkı</label>
+                <input type="text" id="q-opt-E" placeholder="E seçeneği" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Doğru Şık</label>
+              <div class="correct-picker" role="radiogroup" aria-label="Doğru şık seçimi">
+                <label class="radio-pill"><input type="radio" name="q-dogru" value="A" required /><span>A</span></label>
+                <label class="radio-pill"><input type="radio" name="q-dogru" value="B" /><span>B</span></label>
+                <label class="radio-pill"><input type="radio" name="q-dogru" value="C" /><span>C</span></label>
+                <label class="radio-pill"><input type="radio" name="q-dogru" value="D" /><span>D</span></label>
+                <label class="radio-pill"><input type="radio" name="q-dogru" value="E" /><span>E</span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-dayanak">Resmî Madde Dayanağı (mevzuat.gov.tr özeti)</label>
+              <textarea id="q-dayanak" rows="2" placeholder="Madde ...: İlgili resmî hüküm özeti" required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="q-aciklama">KPSS Açıklama &amp; Çözüm Notu</label>
+              <textarea id="q-aciklama" rows="2" placeholder="Doğru cevabın gerekçesi ve sınav tuzağı açıklaması" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="btn-save-question">Cihaza Kaydet</button>
+              <button type="button" class="btn btn-outline" id="btn-save-and-commit">Kaydet ve GitHub'a Commit Et</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Editor Subtab 2: Manage Questions -->
+        <div class="editor-panel" id="epanel-liste">
+          <div class="search-box compact">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="editor-search-input" placeholder="Soru, madde veya ID ara..." autocomplete="off" />
+          </div>
+          <div class="question-list" id="editor-question-list"></div>
+        </div>
+
+        <!-- Editor Subtab 3: GitHub API Direct Commit & JSON Tools -->
+        <div class="editor-panel" id="epanel-github">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>GitHub API ile Doğrudan Commit</h2>
+                <p class="card-sub">Android tarayıcıdan bilgisayar olmadan <code>data/anayasa.json</code> dosyasını güncelle</p>
+              </div>
+              <span class="chip" id="gh-status-chip">Hazır</span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="gh-owner">GitHub Kullanıcı / Organizasyon</label>
+                <input type="text" id="gh-owner" value="suleymankar" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="gh-repo">Repo Adı</label>
+                <input type="text" id="gh-repo" value="KPSSv2" autocomplete="off" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="gh-branch">Dal (Branch)</label>
+                <input type="text" id="gh-branch" value="main" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="gh-path">Dosya Yolu</label>
+                <input type="text" id="gh-path" value="data/anayasa.json" autocomplete="off" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="gh-token">GitHub Personal Access Token (PAT)</label>
+              <div class="input-with-btn">
+                <input type="password" id="gh-token" placeholder="github_pat_... veya ghp_..." autocomplete="off" />
+                <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-token">Göster</button>
+              </div>
+              <label class="checkbox-inline">
+                <input type="checkbox" id="gh-remember-token" checked />
+                <span>Token'ı sadece bu telefonun tarayıcısında (localStorage) sakla</span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label for="gh-commit-msg">Commit Mesajı</label>
+              <input type="text" id="gh-commit-msg" value="Telefondan yeni 2709 Anayasa soruları güncellendi" />
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="btn-gh-commit">GitHub'a Commit Et</button>
+              <button type="button" class="btn btn-outline" id="btn-gh-test">Bağlantıyı Test Et</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-gh-pull">GitHub'dan Güncel Veriyi Çek</button>
+            </div>
+
+            <div class="gh-result hidden" id="gh-result-box" aria-live="polite"></div>
+
+            <details class="help-details">
+              <summary>Android telefondan 1 dakikada Fine-Grained GitHub Token nasıl alınır?</summary>
+              <ol>
+                <li>GitHub.com → Sağ üst profil → <strong>Settings</strong> → <strong>Developer settings</strong> → <strong>Personal access tokens</strong> → <strong>Fine-grained tokens</strong>.</li>
+                <li><strong>Generate new token</strong> butonuna dokun; Repository access kısmından <strong>Only select repositories</strong> → <code>suleymankar/KPSSv2</code> seç.</li>
+                <li>Permissions → Repository permissions → <strong>Contents</strong> yetkisini <strong>Read and write</strong> yap.</li>
+                <li>Oluşan token'ı kopyalayıp yukarıdaki alana yapıştır. Token yalnızca cihazında kalır, doğrudan GitHub API'ye gönderilir.</li>
+              </ol>
+            </details>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>JSON Dışa / İçe Aktar</h2>
+                <p class="card-sub">Yedekle, WhatsApp/Notlar üzerinden paylaş veya toplu soru aktar</p>
+              </div>
+            </div>
+            <div class="json-tools-grid">
+              <button type="button" class="btn btn-outline" id="btn-copy-json">JSON Kopyala</button>
+              <button type="button" class="btn btn-outline" id="btn-download-json">anayasa.json İndir</button>
+              <label class="btn btn-outline file-btn">
+                <span>JSON Dosyası İçe Aktar</span>
+                <input type="file" id="input-import-file" accept=".json,application/json" hidden />
+              </label>
+              <button type="button" class="btn btn-ghost" id="btn-reset-local-bank">Repo Verisine Dön</button>
+            </div>
+            <div class="field mt-12">
+              <label for="json-import-text">Veya JSON Metni Yapıştırıp İçe Aktar</label>
+              <textarea id="json-import-text" rows="4" class="mono" placeholder='{"sorular": [...]} veya tek bir soru dizisi [...] yapıştır'></textarea>
+              <div class="form-actions mt-8">
+                <button type="button" class="btn btn-outline btn-sm" id="btn-import-merge">Mevcut Sorularla Birleştir</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-import-replace">Bankayı Bununla Değiştir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FULL-FOCUS QUIZ / EXAM VIEW -->
+      <section class="tab-view" id="view-quiz" aria-label="Soru Çözüm Ekranı">
+        <div class="quiz-header">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-quiz-exit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span>Çık</span>
+          </button>
+          <div class="quiz-meta">
+            <span class="quiz-mode-label" id="quiz-mode-label">Konu Testi</span>
+            <span class="quiz-counter mono" id="quiz-counter">1 / 8</span>
+          </div>
+          <div class="quiz-header-right">
+            <span class="timer-pill mono hidden" id="quiz-timer">18:00</span>
+            <button type="button" class="icon-btn-sm" id="btn-quiz-map" title="Soru Haritası" aria-label="Soru Haritası">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="quiz-progress-fill" style="width: 0%"></div>
+        </div>
+
+        <div id="quiz-body">
+          <article class="card question-card" id="question-card">
+            <div class="question-tags">
+              <div class="tags-left">
+                <span class="chip chip-navy" id="qview-bolum">Bölüm</span>
+                <span class="chip mono" id="qview-madde">Madde</span>
+                <span class="chip" id="qview-zorluk">Orta</span>
+              </div>
+              <div class="tags-right">
+                <button type="button" class="icon-btn-sm" id="btn-q-fav" title="Favorilere Ekle" aria-label="Favorilere Ekle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </button>
+                <button type="button" class="icon-btn-sm" id="btn-q-edit" title="Soruyu Düzenle" aria-label="Soruyu Düzenle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <p class="question-text" id="qview-text"></p>
+
+            <div class="options-list" id="qview-options" role="radiogroup" aria-label="Cevap Seçenekleri"></div>
+
+            <div class="explanation-box hidden" id="qview-explanation">
+              <div class="explanation-head" id="qview-exp-status"></div>
+              <div class="official-basis">
+                <span class="basis-label">Resmî Madde Dayanağı</span>
+                <p id="qview-dayanak"></p>
+              </div>
+              <p class="explanation-note" id="qview-aciklama"></p>
+            </div>
+          </article>
+
+          <div class="quiz-footer-bar">
+            <button type="button" class="btn btn-outline" id="btn-quiz-prev">Önceki</button>
+            <button type="button" class="btn btn-ghost btn-sm hidden" id="btn-quiz-clear-choice">Boş Bırak</button>
+            <button type="button" class="btn btn-primary" id="btn-quiz-next">Sonraki</button>
+          </div>
+        </div>
+
+        <!-- Quiz / Exam Result Summary -->
+        <div class="result-view hidden" id="quiz-result"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Alt Gezinme">
+      <button type="button" class="bnav-btn active" data-tab="calis" id="bnav-calis">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span>Çalış</span>
+      </button>
+      <button type="button" class="bnav-btn" data-tab="defterim" id="bnav-defterim">
+        <span class="bnav-icon-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="bnav-badge hidden" id="bbadge-wrong">0</span>
+        </span>
+        <span>Defterim</span>
+      </button>
+      <button type="button" class="bnav-btn" data-tab="rehber" id="bnav-rehber">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <span>Rehber</span>
+      </button>
+      <button type="button" class="bnav-btn" data-tab="ekle" id="bnav-ekle">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        <span>Soru Ekle</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Question Map Bottom Sheet Modal -->
+  <div class="sheet-backdrop hidden" id="map-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="map-sheet-title">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h3 id="map-sheet-title">Soru Haritası</h3>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-close-map">Kapat</button>
+      </div>
+      <div class="map-grid" id="quiz-map-grid"></div>
+      <div class="sheet-foot">
+        <button type="button" class="btn btn-primary btn-block" id="btn-finish-from-map">Testi / Denemeyi Bitir</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

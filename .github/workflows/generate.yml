@@ -20,69 +20,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Mevzuat cek ve soru uret
+      - name: Bagimliliklari kur ve betigi calistir
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           pip install requests beautifulsoup4
-          python - << 'EOF'
-          import json, os, shutil, re
-          import requests
-          from bs4 import BeautifulSoup
-
-          api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-          if not api_key:
-              raise RuntimeError("GEMINI_API_KEY secret bulunamadi.")
-
-          with open("config.json", "r", encoding="utf-8") as f:
-              cfg = json.load(f)
-
-          if os.path.exists("source_law.txt"):
-              shutil.copyfile("source_law.txt", "source_law.prev.txt")
-
-          try:
-              resp = requests.get(cfg["url"], timeout=25, headers={"User-Agent": "Mozilla/5.0"})
-              resp.raise_for_status()
-              soup = BeautifulSoup(resp.text, "html.parser")
-              text = "\n".join(line.strip() for line in soup.get_text("\n").splitlines() if line.strip())
-              if len(text) > 1000:
-                  with open("source_law.txt", "w", encoding="utf-8") as f:
-                      f.write(text)
-          except Exception as e:
-              print("Uyari: mevzuat.gov.tr otomatik cekilemedi:", e)
-
-          if not os.path.exists("source_law.txt"):
-              raise RuntimeError("source_law.txt yok. Mevzuat metnini kopyalayip source_law.txt olarak depoya ekleyin.")
-
-          with open("source_law.txt", "r", encoding="utf-8") as f:
-              law_excerpt = f.read()[:35000]
-
-          with open("SKILL.md", "r", encoding="utf-8") as f:
-              skill = f.read()
-
-          count = int(cfg.get("initial_question_count", 10))
-          prompt = f"""{skill}
-
-          Aşağıdaki mevzuat metnine dayanarak {count} adet KPSS A Grubu tarzında 5 şıklı (A, B, C, D, E) soru üret.
-          Yanıtı SADECE geçerli bir JSON dizisi olarak ver, markdown code fence kullanma.
-          Her eleman şu alanlara sahip olsun:
-          {{"id": "ANY-001", "source_ref": "Madde ...", "topic": "...", "stem": "...", "options": {{"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}}, "answer": "A", "explanation": "..."}}
-
-          MEVZUAT METNİ:
-          {law_excerpt}
-          """
-
-          url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-          r = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=60)
-          r.raise_for_status()
-          raw = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-          raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.MULTILINE).strip()
-          questions = json.loads(raw)
-
-          with open("questions.json", "w", encoding="utf-8") as f:
-              json.dump(questions, f, ensure_ascii=False, indent=2)
-          print(f"{len(questions)} soru yazildi.")
-          EOF
+          python generate.py
 
       - name: Degisiklikleri kaydet
         run: |
@@ -93,4 +36,4 @@ jobs:
             git commit -m "KPSS sorularini guncelle"
             git push
           fi
-EOF
+          

@@ -1,0 +1,8 @@
+{
+  "law_name": "Türkiye Cumhuriyeti Anayasası",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5",
+  "check_interval_days": 3,
+  "initial_question_count": 10,
+  "follow_up_question_count": 5,
+  "target_exam": "KPSS A Grubu"
+}

@@ -17,18 +17,23 @@ def main():
     if os.path.exists("source_law.txt"):
         shutil.copyfile("source_law.txt", "source_law.prev.txt")
 
-    try:
-        headers = {"User-Agent": "Mozilla/5.0"}
-        resp = requests.get(cfg["url"], timeout=25, headers=headers)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
-        lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
-        text = "\n".join(lines)
-        if len(text) > 1000:
-            with open("source_law.txt", "w", encoding="utf-8") as f:
-                f.write(text)
-    except Exception as exc:
-        print("Uyari: mevzuat.gov.tr otomatik cekilemedi:", exc)
+    if cfg.get("url"):
+        try:
+            headers = {"User-Agent": "Mozilla/5.0"}
+            resp = requests.get(cfg["url"], timeout=25, headers=headers)
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
+            lines = [
+                line.strip()
+                for line in soup.get_text("\n").splitlines()
+                if line.strip()
+            ]
+            text = "\n".join(lines)
+            if len(text) > 1000:
+                with open("source_law.txt", "w", encoding="utf-8") as f:
+                    f.write(text)
+        except Exception as exc:
+            print("Uyari: mevzuat.gov.tr otomatik cekilemedi:", exc)
 
     if not os.path.exists("source_law.txt"):
         raise RuntimeError(
@@ -79,4 +84,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-  

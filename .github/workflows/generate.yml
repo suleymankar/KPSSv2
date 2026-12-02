@@ -36,4 +36,3 @@ jobs:
             git commit -m "KPSS sorularini guncelle"
             git push
           fi
-          
